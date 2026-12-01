@@ -1,0 +1,144 @@
+{
+  "benchmark": "Windows blue-highlight toggle state",
+  "created_at": "2026-10-04T20:43:43+05:00",
+  "classifier": "blue accent pixels / region pixels >= 0.5",
+  "scope": "Classifies state inside a known target rectangle; target localization is not evaluated.",
+  "summary_by_target_and_scale": {
+    "trigShiftButton": {
+      "total": 6,
+      "positive_count": 2,
+      "negative_count": 4,
+      "both_classes_present": true,
+      "by_scale": {
+        "100%": {
+          "samples": 3,
+          "correct": 3,
+          "false_positive": 0,
+          "false_negative": 0,
+          "accuracy": 1.0
+        },
+        "125%": {
+          "samples": 3,
+          "correct": 3,
+          "false_positive": 0,
+          "false_negative": 0,
+          "accuracy": 1.0
+        }
+      }
+    },
+    "hypShiftButton": {
+      "total": 4,
+      "positive_count": 2,
+      "negative_count": 2,
+      "both_classes_present": true,
+      "by_scale": {
+        "100%": {
+          "samples": 2,
+          "correct": 2,
+          "false_positive": 0,
+          "false_negative": 0,
+          "accuracy": 1.0
+        },
+        "125%": {
+          "samples": 2,
+          "correct": 2,
+          "false_positive": 0,
+          "false_negative": 0,
+          "accuracy": 1.0
+        }
+      }
+    }
+  },
+  "results": [
+    {
+      "target": "trigShiftButton",
+      "frame": "2nd-on_flyout_20261003_01",
+      "scale": "100%",
+      "expected_on": true,
+      "blue_fill_fraction": 0.9817,
+      "predicted_on": true,
+      "crop": "crops\\2nd-on_flyout_20261003_01\\trigShiftButton.png"
+    },
+    {
+      "target": "trigShiftButton",
+      "frame": "2nd-on_flyout_20261003_02",
+      "scale": "125%",
+      "expected_on": true,
+      "blue_fill_fraction": 0.9801,
+      "predicted_on": true,
+      "crop": "crops\\2nd-on_flyout_20261003_02\\trigShiftButton.png"
+    },
+    {
+      "target": "trigShiftButton",
+      "frame": "hyp-off-flyout_20261004_01",
+      "scale": "100%",
+      "expected_on": false,
+      "blue_fill_fraction": 0.0,
+      "predicted_on": false,
+      "crop": "crops\\hyp-off-flyout_20261004_01\\trigShiftButton.png"
+    },
+    {
+      "target": "trigShiftButton",
+      "frame": "hyp-off-flyout_20261004_02",
+      "scale": "125%",
+      "expected_on": false,
+      "blue_fill_fraction": 0.0,
+      "predicted_on": false,
+      "crop": "crops\\hyp-off-flyout_20261004_02\\trigShiftButton.png"
+    },
+    {
+      "target": "trigShiftButton",
+      "frame": "hyp-on_flyout_20261003_01",
+      "scale": "100%",
+      "expected_on": false,
+      "blue_fill_fraction": 0.0,
+      "predicted_on": false,
+      "crop": "crops\\hyp-on_flyout_20261003_01\\trigShiftButton.png"
+    },
+    {
+      "target": "trigShiftButton",
+      "frame": "hyp-on_flyout_20261003_02",
+      "scale": "125%",
+      "expected_on": false,
+      "blue_fill_fraction": 0.0,
+      "predicted_on": false,
+      "crop": "crops\\hyp-on_flyout_20261003_02\\trigShiftButton.png"
+    },
+    {
+      "target": "hypShiftButton",
+      "frame": "hyp-off-flyout_20261004_01",
+      "scale": "100%",
+      "expected_on": false,
+      "blue_fill_fraction": 0.0,
+      "predicted_on": false,
+      "crop": "crops\\hyp-off-flyout_20261004_01\\hypShiftButton.png"
+    },
+    {
+      "target": "hypShiftButton",
+      "frame": "hyp-off-flyout_20261004_02",
+      "scale": "125%",
+      "expected_on": false,
+      "blue_fill_fraction": 0.0,
+      "predicted_on": false,
+      "crop": "crops\\hyp-off-flyout_20261004_02\\hypShiftButton.png"
+    },
+    {
+      "target": "hypShiftButton",
+      "frame": "hyp-on_flyout_20261003_01",
+      "scale": "100%",
+      "expected_on": true,
+      "blue_fill_fraction": 0.9748,
+      "predicted_on": true,
+      "crop": "crops\\hyp-on_flyout_20261003_01\\hypShiftButton.png"
+    },
+    {
+      "target": "hypShiftButton",
+      "frame": "hyp-on_flyout_20261003_02",
+      "scale": "125%",
+      "expected_on": true,
+      "blue_fill_fraction": 0.9749,
+      "predicted_on": true,
+      "crop": "crops\\hyp-on_flyout_20261003_02\\hypShiftButton.png"
+    }
+  ]
+}

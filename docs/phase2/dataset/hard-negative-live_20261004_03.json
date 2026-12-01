@@ -1,0 +1,14 @@
+{
+  "frame": "hard-negative-live_20261004_03",
+  "captured_at": "2026-10-04T21:58:39+05:00",
+  "sample_type": "hard_negative_full_screen",
+  "ground_truth": "no intended Calculator equals-button target; File Explorer foreground window",
+  "foreground_app": "File Explorer",
+  "foreground_is_calculator": false,
+  "screen_size": [
+    1920,
+    1080
+  ],
+  "detector": "find_equals_buttons",
+  "detections": []
+}

@@ -1,0 +1,1507 @@
+{
+  "frame": "hyp-off-flyout",
+  "captured_at": "2026-10-04T20:37:19+05:00",
+  "window": {
+    "hwnd": 1312216,
+    "title": "Калькулятор"
+  },
+  "win_rect": [
+    0,
+    189,
+    1136,
+    865
+  ],
+  "screen_size": [
+    1920,
+    1080
+  ],
+  "monitor": {
+    "offset": [
+      0,
+      0
+    ],
+    "width": 1920,
+    "height": 1080,
+    "rect": [
+      0,
+      0,
+      1920,
+      1080
+    ]
+  },
+  "uia_window_rect": [
+    0,
+    189,
+    1136,
+    865
+  ],
+  "frame_observation": {
+    "uia_window_rect": [
+      0,
+      189,
+      1136,
+      865
+    ],
+    "win32_window_rect": [
+      0,
+      189,
+      1136,
+      865
+    ],
+    "equal": true
+  },
+  "dpi_measured": 96,
+  "dpi_error": null,
+  "dpi_awareness": "per-monitor-v2-requested",
+  "scale_declared": "100%",
+  "scale_match": true,
+  "stability": "pre/grab/post consistent",
+  "timing_ms": {
+    "dump_pre": 31.0,
+    "capture_after_dump_pre": 0.0,
+    "grab": 47.0,
+    "dump_post": 31.0
+  },
+  "dump_errors": {
+    "pre": [
+      "element[1] has empty bounds: (0, 0, 0, 0)",
+      "element[2] has empty bounds: (0, 0, 0, 0)",
+      "element[7] has empty bounds: (0, 0, 0, 0)",
+      "element[21] has empty bounds: (0, 0, 0, 0)",
+      "element[23] has empty bounds: (0, 0, 0, 0)"
+    ],
+    "post": [
+      "element[1] has empty bounds: (0, 0, 0, 0)",
+      "element[2] has empty bounds: (0, 0, 0, 0)",
+      "element[7] has empty bounds: (0, 0, 0, 0)",
+      "element[21] has empty bounds: (0, 0, 0, 0)",
+      "element[23] has empty bounds: (0, 0, 0, 0)"
+    ]
+  },
+  "flags": {
+    "panel_open": false,
+    "flyout_open": true,
+    "2nd_on": false,
+    "2nd_off": true,
+    "hyp_on": false,
+    "hyp_off": true,
+    "rad_on": false,
+    "disp_value": null,
+    "scale_declared": "100%"
+  },
+  "angle_unit_uia_name": "Переключить на градусы",
+  "elements": [
+    {
+      "automation_id": "TitleBar",
+      "name": "Калькулятор",
+      "bbox": [
+        940,
+        190,
+        1128,
+        222
+      ],
+      "bbox_local": [
+        940,
+        190,
+        1128,
+        222
+      ],
+      "in_frame": true
+    },
+    {
+      "automation_id": "Minimize",
+      "name": "Свернуть Калькулятор",
+      "bbox": [
+        990,
+        190,
+        1036,
+        222
+      ],
+      "bbox_local": [
+        990,
+        190,
+        1036,
+        222
+      ],
+      "in_frame": true
+    },
+    {
+      "automation_id": "Maximize",
+      "name": "Развернуть Калькулятор",
+      "bbox": [
+        1036,
+        190,
+        1082,
+        222
+      ],
+      "bbox_local": [
+        1036,
+        190,
+        1082,
+        222
+      ],
+      "in_frame": true
+    },
+    {
+      "automation_id": "Close",
+      "name": "Закрыть Калькулятор",
+      "bbox": [
+        1082,
+        190,
+        1128,
+        222
+      ],
+      "bbox_local": [
+        1082,
+        190,
+        1128,
+        222
+      ],
+      "in_frame": true
+    },
+    {
+      "automation_id": "",
+      "name": "Калькулятор",
+      "bbox": [
+        8,
+        190,
+        1128,
+        857
+      ],
+      "bbox_local": [
+        8,
+        190,
+        1128,
+        857
+      ],
+      "in_frame": true
+    },
+    {
+      "automation_id": "Trigflyout",
+      "name": "",
+      "bbox": [
+        12,
+        528,
+        276,
+        630
+      ],
+      "bbox_local": [
+        12,
+        528,
+        276,
+        630
+      ],
+      "in_frame": true
+    },
+    {
+      "automation_id": "trigShiftButton",
+      "name": "Обратная функция",
+      "bbox": [
+        16,
+        532,
+        79,
+        578
+      ],
+      "toggle_state": 0,
+      "bbox_local": [
+        16,
+        532,
+        79,
+        578
+      ],
+      "in_frame": true
+    },
+    {
+      "automation_id": "hypShiftButton",
+      "name": "Гиперболическая функция",
+      "bbox": [
+        16,
+        580,
+        79,
+        626
+      ],
+      "toggle_state": 0,
+      "bbox_local": [
+        16,
+        580,
+        79,
+        626
+      ],
+      "in_frame": true
+    },
+    {
+      "automation_id": "sinButton",
+      "name": "Синус",
+      "bbox": [
+        81,
+        532,
+        143,
+        578
+      ],
+      "bbox_local": [
+        81,
+        532,
+        143,
+        578
+      ],
+      "in_frame": true
+    },
+    {
+      "automation_id": "cosButton",
+      "name": "Косинус",
+      "bbox": [
+        145,
+        532,
+        208,
+        578
+      ],
+      "bbox_local": [
+        145,
+        532,
+        208,
+        578
+      ],
+      "in_frame": true
+    },
+    {
+      "automation_id": "tanButton",
+      "name": "Тангенс",
+      "bbox": [
+        210,
+        532,
+        272,
+        578
+      ],
+      "bbox_local": [
+        210,
+        532,
+        272,
+        578
+      ],
+      "in_frame": true
+    },
+    {
+      "automation_id": "secButton",
+      "name": "Секанс",
+      "bbox": [
+        81,
+        580,
+        143,
+        626
+      ],
+      "bbox_local": [
+        81,
+        580,
+        143,
+        626
+      ],
+      "in_frame": true
+    },
+    {
+      "automation_id": "cscButton",
+      "name": "Косеканс",
+      "bbox": [
+        145,
+        580,
+        208,
+        626
+      ],
+      "bbox_local": [
+        145,
+        580,
+        208,
+        626
+      ],
+      "in_frame": true
+    },
+    {
+      "automation_id": "cotButton",
+      "name": "Котангенс",
+      "bbox": [
+        210,
+        580,
+        272,
+        626
+      ],
+      "bbox_local": [
+        210,
+        580,
+        272,
+        626
+      ],
+      "in_frame": true
+    },
+    {
+      "automation_id": "Light Dismiss",
+      "name": "Закрыть",
+      "bbox": [
+        8,
+        190,
+        1128,
+        857
+      ],
+      "bbox_local": [
+        8,
+        190,
+        1128,
+        857
+      ],
+      "in_frame": true
+    },
+    {
+      "automation_id": "AppName",
+      "name": "Калькулятор",
+      "bbox": [
+        56,
+        198,
+        125,
+        214
+      ],
+      "bbox_local": [
+        56,
+        198,
+        125,
+        214
+      ],
+      "in_frame": true
+    },
+    {
+      "automation_id": "NavView",
+      "name": "",
+      "bbox": [
+        8,
+        219,
+        1128,
+        857
+      ],
+      "bbox_local": [
+        8,
+        219,
+        1128,
+        857
+      ],
+      "in_frame": true
+    },
+    {
+      "automation_id": "TogglePaneButton",
+      "name": "Открыть навигацию",
+      "bbox": [
+        12,
+        228,
+        52,
+        264
+      ],
+      "bbox_local": [
+        12,
+        228,
+        52,
+        264
+      ],
+      "in_frame": true
+    },
+    {
+      "automation_id": "",
+      "name": "",
+      "bbox": [
+        8,
+        219,
+        1128,
+        857
+      ],
+      "bbox_local": [
+        8,
+        219,
+        1128,
+        857
+      ],
+      "in_frame": true
+    },
+    {
+      "automation_id": "CalculatorResults",
+      "name": "Отображать как 0",
+      "bbox": [
+        8,
+        300,
+        808,
+        398
+      ],
+      "value": "0",
+      "value_source": "CurrentName numeric fallback",
+      "bbox_local": [
+        8,
+        300,
+        808,
+        398
+      ],
+      "in_frame": true
+    },
+    {
+      "automation_id": "ScientificAngleOperators",
+      "name": "Операторы для вычисления углов",
+      "bbox": [
+        12,
+        399,
+        170,
+        440
+      ],
+      "bbox_local": [
+        12,
+        399,
+        170,
+        440
+      ],
+      "in_frame": true
+    },
+    {
+      "automation_id": "degButton",
+      "name": "Переключить на градусы",
+      "bbox": [
+        12,
+        399,
+        90,
+        440
+      ],
+      "bbox_local": [
+        12,
+        399,
+        90,
+        440
+      ],
+      "in_frame": true
+    },
+    {
+      "automation_id": "ftoeButton",
+      "name": "Экспоненциальное представление",
+      "bbox": [
+        92,
+        399,
+        170,
+        440
+      ],
+      "toggle_state": 0,
+      "bbox_local": [
+        92,
+        399,
+        170,
+        440
+      ],
+      "in_frame": true
+    },
+    {
+      "automation_id": "MemoryPanel",
+      "name": "Элементы управления памятью",
+      "bbox": [
+        12,
+        442,
+        410,
+        483
+      ],
+      "bbox_local": [
+        12,
+        442,
+        410,
+        483
+      ],
+      "in_frame": true
+    },
+    {
+      "automation_id": "ClearMemoryButton",
+      "name": "Очистка всей памяти",
+      "bbox": [
+        12,
+        442,
+        90,
+        483
+      ],
+      "bbox_local": [
+        12,
+        442,
+        90,
+        483
+      ],
+      "in_frame": true
+    },
+    {
+      "automation_id": "MemRecall",
+      "name": "Вызов из памяти",
+      "bbox": [
+        92,
+        442,
+        170,
+        483
+      ],
+      "bbox_local": [
+        92,
+        442,
+        170,
+        483
+      ],
+      "in_frame": true
+    },
+    {
+      "automation_id": "MemPlus",
+      "name": "Добавление памяти",
+      "bbox": [
+        172,
+        442,
+        250,
+        483
+      ],
+      "bbox_local": [
+        172,
+        442,
+        250,
+        483
+      ],
+      "in_frame": true
+    },
+    {
+      "automation_id": "MemMinus",
+      "name": "Вычитание памяти",
+      "bbox": [
+        252,
+        442,
+        330,
+        483
+      ],
+      "bbox_local": [
+        252,
+        442,
+        330,
+        483
+      ],
+      "in_frame": true
+    },
+    {
+      "automation_id": "memButton",
+      "name": "Сохранение в памяти",
+      "bbox": [
+        332,
+        442,
+        410,
+        483
+      ],
+      "bbox_local": [
+        332,
+        442,
+        410,
+        483
+      ],
+      "in_frame": true
+    },
+    {
+      "automation_id": "",
+      "name": "Панели научных операторов",
+      "bbox": [
+        8,
+        488,
+        808,
+        528
+      ],
+      "bbox_local": [
+        8,
+        488,
+        808,
+        528
+      ],
+      "in_frame": true
+    },
+    {
+      "automation_id": "",
+      "name": "Тригонометрия",
+      "bbox": [
+        11,
+        490,
+        159,
+        528
+      ],
+      "bbox_local": [
+        11,
+        490,
+        159,
+        528
+      ],
+      "in_frame": true
+    },
+    {
+      "automation_id": "trigButton",
+      "name": "Тригонометрия",
+      "bbox": [
+        12,
+        491,
+        158,
+        527
+      ],
+      "toggle_state": 1,
+      "bbox_local": [
+        12,
+        491,
+        158,
+        527
+      ],
+      "in_frame": true
+    },
+    {
+      "automation_id": "",
+      "name": "Тригонометрия",
+      "bbox": [
+        44,
+        501,
+        130,
+        517
+      ],
+      "bbox_local": [
+        44,
+        501,
+        130,
+        517
+      ],
+      "in_frame": true
+    },
+    {
+      "automation_id": "",
+      "name": "Функции",
+      "bbox": [
+        159,
+        490,
+        269,
+        528
+      ],
+      "bbox_local": [
+        159,
+        490,
+        269,
+        528
+      ],
+      "in_frame": true
+    },
+    {
+      "automation_id": "funcButton",
+      "name": "Функции",
+      "bbox": [
+        160,
+        491,
+        268,
+        527
+      ],
+      "toggle_state": 0,
+      "bbox_local": [
+        160,
+        491,
+        268,
+        527
+      ],
+      "in_frame": true
+    },
+    {
+      "automation_id": "",
+      "name": "Функция",
+      "bbox": [
+        192,
+        501,
+        240,
+        517
+      ],
+      "bbox_local": [
+        192,
+        501,
+        240,
+        517
+      ],
+      "in_frame": true
+    },
+    {
+      "automation_id": "shiftButton",
+      "name": "Обратная функция",
+      "bbox": [
+        12,
+        529,
+        169,
+        574
+      ],
+      "toggle_state": 0,
+      "bbox_local": [
+        12,
+        529,
+        169,
+        574
+      ],
+      "in_frame": true
+    },
+    {
+      "automation_id": "piButton",
+      "name": "Пи",
+      "bbox": [
+        171,
+        529,
+        328,
+        574
+      ],
+      "bbox_local": [
+        171,
+        529,
+        328,
+        574
+      ],
+      "in_frame": true
+    },
+    {
+      "automation_id": "eulerButton",
+      "name": "Эйлерово число",
+      "bbox": [
+        330,
+        529,
+        487,
+        574
+      ],
+      "bbox_local": [
+        330,
+        529,
+        487,
+        574
+      ],
+      "in_frame": true
+    },
+    {
+      "automation_id": "DisplayControls",
+      "name": "Элементы управления отображением",
+      "bbox": [
+        489,
+        529,
+        804,
+        574
+      ],
+      "bbox_local": [
+        489,
+        529,
+        804,
+        574
+      ],
+      "in_frame": true
+    },
+    {
+      "automation_id": "clearButton",
+      "name": "Очистить",
+      "bbox": [
+        489,
+        529,
+        646,
+        574
+      ],
+      "bbox_local": [
+        489,
+        529,
+        646,
+        574
+      ],
+      "in_frame": true
+    },
+    {
+      "automation_id": "backSpaceButton",
+      "name": "Удаление предыдущего символа",
+      "bbox": [
+        648,
+        529,
+        804,
+        574
+      ],
+      "bbox_local": [
+        648,
+        529,
+        804,
+        574
+      ],
+      "in_frame": true
+    },
+    {
+      "automation_id": "",
+      "name": "Научные функции",
+      "bbox": [
+        12,
+        576,
+        169,
+        853
+      ],
+      "bbox_local": [
+        12,
+        576,
+        169,
+        853
+      ],
+      "in_frame": true
+    },
+    {
+      "automation_id": "xpower2Button",
+      "name": "Квадрат",
+      "bbox": [
+        12,
+        576,
+        169,
+        621
+      ],
+      "bbox_local": [
+        12,
+        576,
+        169,
+        621
+      ],
+      "in_frame": true
+    },
+    {
+      "automation_id": "squareRootButton",
+      "name": "Квадратный корень",
+      "bbox": [
+        12,
+        623,
+        169,
+        667
+      ],
+      "bbox_local": [
+        12,
+        623,
+        169,
+        667
+      ],
+      "in_frame": true
+    },
+    {
+      "automation_id": "powerButton",
+      "name": "\"X\" в степени",
+      "bbox": [
+        12,
+        669,
+        169,
+        714
+      ],
+      "bbox_local": [
+        12,
+        669,
+        169,
+        714
+      ],
+      "in_frame": true
+    },
+    {
+      "automation_id": "powerOf10Button",
+      "name": "Десять в степени",
+      "bbox": [
+        12,
+        716,
+        169,
+        760
+      ],
+      "bbox_local": [
+        12,
+        716,
+        169,
+        760
+      ],
+      "in_frame": true
+    },
+    {
+      "automation_id": "logBase10Button",
+      "name": "Логарифм",
+      "bbox": [
+        12,
+        762,
+        169,
+        807
+      ],
+      "bbox_local": [
+        12,
+        762,
+        169,
+        807
+      ],
+      "in_frame": true
+    },
+    {
+      "automation_id": "logBaseEButton",
+      "name": "Натуральный логарифм",
+      "bbox": [
+        12,
+        809,
+        169,
+        853
+      ],
+      "bbox_local": [
+        12,
+        809,
+        169,
+        853
+      ],
+      "in_frame": true
+    },
+    {
+      "automation_id": "invertButton",
+      "name": "Обратная величина",
+      "bbox": [
+        171,
+        576,
+        328,
+        621
+      ],
+      "bbox_local": [
+        171,
+        576,
+        328,
+        621
+      ],
+      "in_frame": true
+    },
+    {
+      "automation_id": "absButton",
+      "name": "Абсолютная величина",
+      "bbox": [
+        330,
+        576,
+        487,
+        621
+      ],
+      "bbox_local": [
+        330,
+        576,
+        487,
+        621
+      ],
+      "in_frame": true
+    },
+    {
+      "automation_id": "expButton",
+      "name": "Экспоненциальная",
+      "bbox": [
+        489,
+        576,
+        646,
+        621
+      ],
+      "bbox_local": [
+        489,
+        576,
+        646,
+        621
+      ],
+      "in_frame": true
+    },
+    {
+      "automation_id": "modButton",
+      "name": "Остаток от деления",
+      "bbox": [
+        648,
+        576,
+        804,
+        621
+      ],
+      "bbox_local": [
+        648,
+        576,
+        804,
+        621
+      ],
+      "in_frame": true
+    },
+    {
+      "automation_id": "openParenthesisButton",
+      "name": "Открывающая круглая скобка",
+      "bbox": [
+        171,
+        623,
+        328,
+        667
+      ],
+      "bbox_local": [
+        171,
+        623,
+        328,
+        667
+      ],
+      "in_frame": true
+    },
+    {
+      "automation_id": "closeParenthesisButton",
+      "name": "Закрывающая круглая скобка",
+      "bbox": [
+        330,
+        623,
+        487,
+        667
+      ],
+      "bbox_local": [
+        330,
+        623,
+        487,
+        667
+      ],
+      "in_frame": true
+    },
+    {
+      "automation_id": "factorialButton",
+      "name": "Факториал",
+      "bbox": [
+        489,
+        623,
+        646,
+        667
+      ],
+      "bbox_local": [
+        489,
+        623,
+        646,
+        667
+      ],
+      "in_frame": true
+    },
+    {
+      "automation_id": "StandardOperators",
+      "name": "Стандартные операторы",
+      "bbox": [
+        648,
+        623,
+        804,
+        853
+      ],
+      "bbox_local": [
+        648,
+        623,
+        804,
+        853
+      ],
+      "in_frame": true
+    },
+    {
+      "automation_id": "divideButton",
+      "name": "Разделить на",
+      "bbox": [
+        648,
+        623,
+        804,
+        667
+      ],
+      "bbox_local": [
+        648,
+        623,
+        804,
+        667
+      ],
+      "in_frame": true
+    },
+    {
+      "automation_id": "multiplyButton",
+      "name": "Умножить на",
+      "bbox": [
+        648,
+        669,
+        804,
+        714
+      ],
+      "bbox_local": [
+        648,
+        669,
+        804,
+        714
+      ],
+      "in_frame": true
+    },
+    {
+      "automation_id": "minusButton",
+      "name": "Минус",
+      "bbox": [
+        648,
+        716,
+        804,
+        760
+      ],
+      "bbox_local": [
+        648,
+        716,
+        804,
+        760
+      ],
+      "in_frame": true
+    },
+    {
+      "automation_id": "plusButton",
+      "name": "Плюс",
+      "bbox": [
+        648,
+        762,
+        804,
+        807
+      ],
+      "bbox_local": [
+        648,
+        762,
+        804,
+        807
+      ],
+      "in_frame": true
+    },
+    {
+      "automation_id": "equalButton",
+      "name": "Равно",
+      "bbox": [
+        648,
+        809,
+        804,
+        853
+      ],
+      "bbox_local": [
+        648,
+        809,
+        804,
+        853
+      ],
+      "in_frame": true
+    },
+    {
+      "automation_id": "negateButton",
+      "name": "Положительное отрицательное",
+      "bbox": [
+        171,
+        809,
+        328,
+        853
+      ],
+      "bbox_local": [
+        171,
+        809,
+        328,
+        853
+      ],
+      "in_frame": true
+    },
+    {
+      "automation_id": "NumberPad",
+      "name": "Числовая панель",
+      "bbox": [
+        171,
+        669,
+        646,
+        853
+      ],
+      "bbox_local": [
+        171,
+        669,
+        646,
+        853
+      ],
+      "in_frame": true
+    },
+    {
+      "automation_id": "num0Button",
+      "name": "Нуль",
+      "bbox": [
+        330,
+        809,
+        487,
+        853
+      ],
+      "bbox_local": [
+        330,
+        809,
+        487,
+        853
+      ],
+      "in_frame": true
+    },
+    {
+      "automation_id": "num1Button",
+      "name": "Один",
+      "bbox": [
+        171,
+        762,
+        328,
+        807
+      ],
+      "bbox_local": [
+        171,
+        762,
+        328,
+        807
+      ],
+      "in_frame": true
+    },
+    {
+      "automation_id": "num2Button",
+      "name": "Два",
+      "bbox": [
+        330,
+        762,
+        487,
+        807
+      ],
+      "bbox_local": [
+        330,
+        762,
+        487,
+        807
+      ],
+      "in_frame": true
+    },
+    {
+      "automation_id": "num3Button",
+      "name": "Три",
+      "bbox": [
+        489,
+        762,
+        646,
+        807
+      ],
+      "bbox_local": [
+        489,
+        762,
+        646,
+        807
+      ],
+      "in_frame": true
+    },
+    {
+      "automation_id": "num4Button",
+      "name": "Четыре",
+      "bbox": [
+        171,
+        716,
+        328,
+        760
+      ],
+      "bbox_local": [
+        171,
+        716,
+        328,
+        760
+      ],
+      "in_frame": true
+    },
+    {
+      "automation_id": "num5Button",
+      "name": "Пять",
+      "bbox": [
+        330,
+        716,
+        487,
+        760
+      ],
+      "bbox_local": [
+        330,
+        716,
+        487,
+        760
+      ],
+      "in_frame": true
+    },
+    {
+      "automation_id": "num6Button",
+      "name": "Шесть",
+      "bbox": [
+        489,
+        716,
+        646,
+        760
+      ],
+      "bbox_local": [
+        489,
+        716,
+        646,
+        760
+      ],
+      "in_frame": true
+    },
+    {
+      "automation_id": "num7Button",
+      "name": "Семь",
+      "bbox": [
+        171,
+        669,
+        328,
+        714
+      ],
+      "bbox_local": [
+        171,
+        669,
+        328,
+        714
+      ],
+      "in_frame": true
+    },
+    {
+      "automation_id": "num8Button",
+      "name": "Восемь",
+      "bbox": [
+        330,
+        669,
+        487,
+        714
+      ],
+      "bbox_local": [
+        330,
+        669,
+        487,
+        714
+      ],
+      "in_frame": true
+    },
+    {
+      "automation_id": "num9Button",
+      "name": "Девять",
+      "bbox": [
+        489,
+        669,
+        646,
+        714
+      ],
+      "bbox_local": [
+        489,
+        669,
+        646,
+        714
+      ],
+      "in_frame": true
+    },
+    {
+      "automation_id": "decimalSeparatorButton",
+      "name": "Десятичный разделитель",
+      "bbox": [
+        489,
+        809,
+        646,
+        853
+      ],
+      "bbox_local": [
+        489,
+        809,
+        646,
+        853
+      ],
+      "in_frame": true
+    },
+    {
+      "automation_id": "DockPanel",
+      "name": "Списки журналов и памяти",
+      "bbox": [
+        808,
+        219,
+        1128,
+        857
+      ],
+      "bbox_local": [
+        808,
+        219,
+        1128,
+        857
+      ],
+      "in_frame": true
+    },
+    {
+      "automation_id": "DockPivot",
+      "name": "",
+      "bbox": [
+        808,
+        219,
+        1128,
+        857
+      ],
+      "bbox_local": [
+        808,
+        219,
+        1128,
+        857
+      ],
+      "in_frame": true
+    },
+    {
+      "automation_id": "HistoryLabel",
+      "name": "Журнала еще нет. Журнал",
+      "bbox": [
+        808,
+        219,
+        882,
+        267
+      ],
+      "bbox_local": [
+        808,
+        219,
+        882,
+        267
+      ],
+      "in_frame": true
+    },
+    {
+      "automation_id": "HistoryEmpty",
+      "name": "Журнала еще нет.",
+      "bbox": [
+        820,
+        285,
+        1104,
+        857
+      ],
+      "bbox_local": [
+        820,
+        285,
+        1104,
+        857
+      ],
+      "in_frame": true
+    },
+    {
+      "automation_id": "MemoryLabel",
+      "name": "Нет сохраненных элементов в памяти. Память",
+      "bbox": [
+        882,
+        219,
+        953,
+        267
+      ],
+      "bbox_local": [
+        882,
+        219,
+        953,
+        267
+      ],
+      "in_frame": true
+    },
+    {
+      "automation_id": "Header",
+      "name": "Режим калькулятора Инженерный",
+      "bbox": [
+        56,
+        231,
+        183,
+        258
+      ],
+      "bbox_local": [
+        56,
+        231,
+        183,
+        258
+      ],
+      "in_frame": true
+    },
+    {
+      "automation_id": "",
+      "name": "",
+      "bbox": [
+        8,
+        222,
+        1128,
+        857
+      ],
+      "bbox_local": [
+        8,
+        222,
+        1128,
+        857
+      ],
+      "in_frame": true
+    }
+  ],
+  "out_of_frame_elements": [],
+  "markup_status": "preliminary",
+  "verified_elements": [
+    "TogglePaneButton",
+    "equalButton",
+    "hypShiftButton",
+    "trigShiftButton"
+  ],
+  "notes": "",
+  "coordinate_mapping": "UIA screen coordinates translated by monitor offset; not yet manually calibrated"
+}

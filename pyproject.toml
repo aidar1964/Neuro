@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "neuro"
+version = "0.1.0"
+description = "Autonomous AI personality living in the computer"
+requires-python = ">=3.10"
+dependencies = [
+    "pydantic>=2",
+    "pyyaml",
+    "pywin32",
+    "psutil",
+    "mss",
+    "pillow",
+    "pynput",
+    "comtypes",
+    "websockets>=13",
+]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.setuptools]
+packages = ["neuro", "neuro.avatar", "neuro.body", "neuro.body.human", "neuro.core", "neuro.cognition", "neuro.emotion", "neuro.memory", "neuro.persona", "neuro.scenarios"]

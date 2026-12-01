@@ -1,0 +1,15 @@
+{
+  "frame": "hard-negative-live_20261004_04",
+  "captured_at": "2026-10-04T22:06:30+05:00",
+  "sample_type": "hard_negative_full_screen",
+  "ground_truth": "no intended Calculator equals-button target; browser foreground on neutral page per user",
+  "foreground_app": "Browser",
+  "foreground_process": "msedge.exe",
+  "foreground_is_calculator": false,
+  "screen_size": [
+    1920,
+    1080
+  ],
+  "detector": "find_equals_buttons",
+  "detections": []
+}

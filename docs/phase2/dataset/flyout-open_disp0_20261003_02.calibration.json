@@ -1,0 +1,149 @@
+{
+  "protocol": {
+    "tolerance_px": 4.0,
+    "train_anchors": [
+      "TogglePaneButton",
+      "Close",
+      "logBaseEButton",
+      "equalButton",
+      "expButton"
+    ],
+    "control_anchors": [
+      "Minimize",
+      "Maximize"
+    ],
+    "display_excluded": "the manually selected text center differs from the UIA display rectangle center",
+    "click_repeatability_px": 4.34,
+    "repeatability_is_absolute_accuracy": false
+  },
+  "window_image_local": [
+    277.0,
+    168.0,
+    1413.0,
+    844.0
+  ],
+  "train_span_px": {
+    "x": 1059.5,
+    "y": 618.5
+  },
+  "affine": {
+    "x": {
+      "a": 1.000353,
+      "b": -2.074,
+      "train_max_residual_px": 1.39
+    },
+    "y": {
+      "a": 0.998541,
+      "b": 2.172,
+      "train_max_residual_px": 2.09
+    }
+  },
+  "control_residuals": [
+    {
+      "automation_id": "Minimize",
+      "residual_px": 3.53
+    },
+    {
+      "automation_id": "Maximize",
+      "residual_px": 0.42
+    }
+  ],
+  "max_control_residual_px": 3.53,
+  "verdict": "A",
+  "verdict_boundary": "A: transform works on this frame and its held-out controls only; it does not validate future frames",
+  "points": [
+    {
+      "automation_id": "TogglePaneButton",
+      "name": "Открыть навигацию",
+      "split": "train",
+      "uia_center_image_local": [
+        316.0,
+        239.5
+      ],
+      "manual_click_image_local": [
+        315.42857142857144,
+        240.0
+      ]
+    },
+    {
+      "automation_id": "Close",
+      "name": "Закрыть Калькулятор",
+      "split": "train",
+      "uia_center_image_local": [
+        1375.5,
+        189.0
+      ],
+      "manual_click_image_local": [
+        1374.1714285714286,
+        192.0
+      ]
+    },
+    {
+      "automation_id": "logBaseEButton",
+      "name": "Натуральный логарифм",
+      "split": "train",
+      "uia_center_image_local": [
+        361.0,
+        807.5
+      ],
+      "manual_click_image_local": [
+        357.9428571428572,
+        810.5142857142857
+      ]
+    },
+    {
+      "automation_id": "equalButton",
+      "name": "Равно",
+      "split": "train",
+      "uia_center_image_local": [
+        930.0,
+        807.5
+      ],
+      "manual_click_image_local": [
+        928.4571428571429,
+        806.4000000000001
+      ]
+    },
+    {
+      "automation_id": "expButton",
+      "name": "Экспоненциальная",
+      "split": "train",
+      "uia_center_image_local": [
+        787.0,
+        573.0
+      ],
+      "manual_click_image_local": [
+        784.4571428571429,
+        574.6285714285715
+      ]
+    },
+    {
+      "automation_id": "Minimize",
+      "name": "Свернуть Калькулятор",
+      "split": "control",
+      "uia_center_image_local": [
+        1261.5,
+        189.0
+      ],
+      "manual_click_image_local": [
+        1261.7142857142858,
+        187.8857142857143
+      ]
+    },
+    {
+      "automation_id": "Maximize",
+      "name": "Развернуть Калькулятор",
+      "split": "control",
+      "uia_center_image_local": [
+        1318.5,
+        189.0
+      ],
+      "manual_click_image_local": [
+        1316.5714285714287,
+        190.62857142857143
+      ]
+    }
+  ],
+  "frame_png": "flyout-open_disp0_20261003_02.png",
+  "calibrated_at": "2026-10-03T02:12:20+05:00"
+}

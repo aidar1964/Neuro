@@ -1,0 +1,16 @@
+{
+  "frame": "hard-negative-live_20261118_03",
+  "captured_at": "2026-11-18T20:55:59+05:00",
+  "sample_type": "hard_negative_full_screen",
+  "ground_truth": "Телеграм веб в Edge (плотный синий UI)",
+  "foreground_is_calculator": false,
+  "foreground_title": "ЖОПА и еще 1 страница — Личный: Microsoft​ Edge",
+  "foreground_process": "msedge.exe",
+  "screen_size": [
+    1920,
+    1080
+  ],
+  "detector": "find_equals_buttons",
+  "detections": [],
+  "notes": "captured by tools/capture_negative.py (read-only); label corrected: originally misclicked page"
+}

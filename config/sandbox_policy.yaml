@@ -1,0 +1,14 @@
+apps:
+  - calculatorapp.exe
+  - calc.exe
+  - applicationframehost.exe
+  - searchhost.exe
+  - startmenuexperiencehost.exe
+  - explorer.exe
+  - notepad.exe
+  - msedge.exe
+actions:
+  mouse: [move, click]
+  keyboard: [type, press]
+  screen: [capture]
+system_keys: [win, cmd]

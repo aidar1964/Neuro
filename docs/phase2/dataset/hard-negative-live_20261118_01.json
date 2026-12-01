@@ -1,0 +1,16 @@
+{
+  "frame": "hard-negative-live_20261118_01",
+  "captured_at": "2026-11-18T20:53:05+05:00",
+  "sample_type": "hard_negative_full_screen",
+  "ground_truth": "терминал PowerShell",
+  "foreground_is_calculator": false,
+  "foreground_title": "Windows PowerShell",
+  "foreground_process": "WindowsTerminal.exe",
+  "screen_size": [
+    1920,
+    1080
+  ],
+  "detector": "find_equals_buttons",
+  "detections": [],
+  "notes": "captured by tools/capture_negative.py (read-only)"
+}

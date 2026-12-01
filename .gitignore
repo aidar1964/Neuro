@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# Виртуальное окружение
+.venv/
+.venv-paddle/
+venv/
+
+# Личные данные Neuro (дневник, снапшоты, паспорт)
+data/
+config/identity.yaml
+
+# IDE / редакторы
+.vscode/
+.idea/
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Архивы/временные
+*.bak
+*.rar
+
+# Тесты/покрытие
+.pytest_cache/
+.coverage
+htmlcov/
+# Логи
+logs/
+*.log
+
+# Инструменты редактора
+.zcode/
+.zcodeignore
+.github/

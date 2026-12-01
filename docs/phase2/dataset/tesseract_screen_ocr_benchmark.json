@@ -1,0 +1,1402 @@
+{
+  "benchmark": "Tesseract screen-level OCR localization",
+  "created_at": "2026-11-21T15:01:25+05:00",
+  "scope": "Calculator window cropped from capture metadata; window discovery is not evaluated. Only manually verified target boxes are scored.",
+  "tesseract": "rus+eng, OEM 1, PSM 11, TSV",
+  "sample_count": 49,
+  "found_count": 13,
+  "localization_rate": 0.2653,
+  "false_match_count": 27,
+  "mean_bbox_iou": 0.0503,
+  "summary_by_scale_and_target": {
+    "100%:Header": {
+      "count": 1,
+      "found": 1,
+      "localization_rate": 1.0,
+      "false_match_count": 0,
+      "mean_bbox_iou": 0.7594,
+      "mean_frame_ocr_elapsed_ms": 172.0
+    },
+    "100%:Scientific": {
+      "count": 1,
+      "found": 1,
+      "localization_rate": 1.0,
+      "false_match_count": 0,
+      "mean_bbox_iou": 0.1223,
+      "mean_frame_ocr_elapsed_ms": 218.0
+    },
+    "100%:degButton": {
+      "count": 1,
+      "found": 1,
+      "localization_rate": 1.0,
+      "false_match_count": 0,
+      "mean_bbox_iou": 0.0781,
+      "mean_frame_ocr_elapsed_ms": 172.0
+    },
+    "100%:equalButton": {
+      "count": 17,
+      "found": 0,
+      "localization_rate": 0.0,
+      "false_match_count": 14,
+      "mean_bbox_iou": 0.0,
+      "mean_frame_ocr_elapsed_ms": 194.0
+    },
+    "100%:hypShiftButton": {
+      "count": 3,
+      "found": 2,
+      "localization_rate": 0.6667,
+      "false_match_count": 0,
+      "mean_bbox_iou": 0.0497,
+      "mean_frame_ocr_elapsed_ms": 182.3
+    },
+    "100%:radButton": {
+      "count": 1,
+      "found": 1,
+      "localization_rate": 1.0,
+      "false_match_count": 0,
+      "mean_bbox_iou": 0.0814,
+      "mean_frame_ocr_elapsed_ms": 172.0
+    },
+    "100%:trigShiftButton": {
+      "count": 1,
+      "found": 0,
+      "localization_rate": 0.0,
+      "false_match_count": 0,
+      "mean_bbox_iou": 0.0,
+      "mean_frame_ocr_elapsed_ms": 188.0
+    },
+    "125%:Header": {
+      "count": 1,
+      "found": 1,
+      "localization_rate": 1.0,
+      "false_match_count": 0,
+      "mean_bbox_iou": 0.7168,
+      "mean_frame_ocr_elapsed_ms": 187.0
+    },
+    "125%:Scientific": {
+      "count": 1,
+      "found": 1,
+      "localization_rate": 1.0,
+      "false_match_count": 0,
+      "mean_bbox_iou": 0.128,
+      "mean_frame_ocr_elapsed_ms": 250.0
+    },
+    "125%:cosButton": {
+      "count": 1,
+      "found": 1,
+      "localization_rate": 1.0,
+      "false_match_count": 0,
+      "mean_bbox_iou": 0.0367,
+      "mean_frame_ocr_elapsed_ms": 203.0
+    },
+    "125%:degButton": {
+      "count": 1,
+      "found": 1,
+      "localization_rate": 1.0,
+      "false_match_count": 0,
+      "mean_bbox_iou": 0.0757,
+      "mean_frame_ocr_elapsed_ms": 187.0
+    },
+    "125%:equalButton": {
+      "count": 16,
+      "found": 0,
+      "localization_rate": 0.0,
+      "false_match_count": 13,
+      "mean_bbox_iou": 0.0,
+      "mean_frame_ocr_elapsed_ms": 210.9
+    },
+    "125%:hypShiftButton": {
+      "count": 2,
+      "found": 2,
+      "localization_rate": 1.0,
+      "false_match_count": 0,
+      "mean_bbox_iou": 0.0703,
+      "mean_frame_ocr_elapsed_ms": 226.5
+    },
+    "125%:trigButton": {
+      "count": 1,
+      "found": 1,
+      "localization_rate": 1.0,
+      "false_match_count": 0,
+      "mean_bbox_iou": 0.1773,
+      "mean_frame_ocr_elapsed_ms": 203.0
+    },
+    "125%:trigShiftButton": {
+      "count": 1,
+      "found": 0,
+      "localization_rate": 0.0,
+      "false_match_count": 0,
+      "mean_bbox_iou": 0.0,
+      "mean_frame_ocr_elapsed_ms": 250.0
+    }
+  },
+  "results": [
+    {
+      "frame": "2nd-on_flyout_20261003_01",
+      "scale": "100%",
+      "elapsed_ms": 297.0,
+      "automation_id": "equalButton",
+      "expected_glyph": "=",
+      "bbox": [
+        1054,
+        660,
+        1175,
+        695
+      ],
+      "found": false,
+      "false_match_count": 1,
+      "best_bbox_iou": 0.0,
+      "detections": [
+        {
+          "text": "=",
+          "bbox": [
+            573,
+            227,
+            587,
+            228
+          ],
+          "confidence": 95.643341
+        }
+      ]
+    },
+    {
+      "frame": "2nd-on_flyout_20261003_02",
+      "scale": "125%",
+      "elapsed_ms": 203.0,
+      "automation_id": "equalButton",
+      "expected_glyph": "=",
+      "bbox": [
+        1244,
+        850,
+        1382,
+        893
+      ],
+      "found": false,
+      "false_match_count": 0,
+      "best_bbox_iou": 0.0,
+      "detections": []
+    },
+    {
+      "frame": "base_closed_disp0_20261003_01",
+      "scale": "100%",
+      "elapsed_ms": 172.0,
+      "automation_id": "degButton",
+      "expected_glyph": "DEG",
+      "bbox": [
+        973,
+        193,
+        1051,
+        227
+      ],
+      "found": true,
+      "false_match_count": 0,
+      "best_bbox_iou": 0.0781,
+      "detections": [
+        {
+          "text": "DEG",
+          "bbox": [
+            1001,
+            207,
+            1024,
+            216
+          ],
+          "confidence": 96.208817
+        }
+      ]
+    },
+    {
+      "frame": "base_closed_disp0_20261003_01",
+      "scale": "100%",
+      "elapsed_ms": 172.0,
+      "automation_id": "equalButton",
+      "expected_glyph": "=",
+      "bbox": [
+        1467,
+        534,
+        1588,
+        569
+      ],
+      "found": false,
+      "false_match_count": 1,
+      "best_bbox_iou": 0.0,
+      "detections": [
+        {
+          "text": "=",
+          "bbox": [
+            986,
+            101,
+            1000,
+            102
+          ],
+          "confidence": 95.452271
+        }
+      ]
+    },
+    {
+      "frame": "base_closed_disp0_20261003_01",
+      "scale": "100%",
+      "elapsed_ms": 172.0,
+      "automation_id": "Header",
+      "expected_glyph": "Инженерный",
+      "bbox": [
+        1017,
+        82,
+        1144,
+        109
+      ],
+      "found": true,
+      "false_match_count": 0,
+      "best_bbox_iou": 0.7594,
+      "detections": [
+        {
+          "text": "Инженерный",
+          "bbox": [
+            1017,
+            88,
+            1141,
+            109
+          ],
+          "confidence": 96.653091
+        }
+      ]
+    },
+    {
+      "frame": "base_closed_disp0_20261003_02",
+      "scale": "125%",
+      "elapsed_ms": 187.0,
+      "automation_id": "degButton",
+      "expected_glyph": "DEG",
+      "bbox": [
+        291,
+        360,
+        389,
+        403
+      ],
+      "found": true,
+      "false_match_count": 0,
+      "best_bbox_iou": 0.0757,
+      "detections": [
+        {
+          "text": "DEG",
+          "bbox": [
+            326,
+            378,
+            355,
+            389
+          ],
+          "confidence": 90.788216
+        }
+      ]
+    },
+    {
+      "frame": "base_closed_disp0_20261003_02",
+      "scale": "125%",
+      "elapsed_ms": 187.0,
+      "automation_id": "equalButton",
+      "expected_glyph": "=",
+      "bbox": [
+        861,
+        786,
+        999,
+        829
+      ],
+      "found": false,
+      "false_match_count": 1,
+      "best_bbox_iou": 0.0,
+      "detections": [
+        {
+          "text": "=",
+          "bbox": [
+            1041,
+            258,
+            1061,
+            262
+          ],
+          "confidence": 67.639069
+        }
+      ]
+    },
+    {
+      "frame": "base_closed_disp0_20261003_02",
+      "scale": "125%",
+      "elapsed_ms": 187.0,
+      "automation_id": "Header",
+      "expected_glyph": "Инженерный",
+      "bbox": [
+        346,
+        220,
+        505,
+        254
+      ],
+      "found": true,
+      "false_match_count": 0,
+      "best_bbox_iou": 0.7168,
+      "detections": [
+        {
+          "text": "Инженерный",
+          "bbox": [
+            346,
+            229,
+            501,
+            254
+          ],
+          "confidence": 96.852119
+        }
+      ]
+    },
+    {
+      "frame": "disp-big_closed_20261003_01",
+      "scale": "100%",
+      "elapsed_ms": 188.0,
+      "automation_id": "equalButton",
+      "expected_glyph": "=",
+      "bbox": [
+        1014,
+        735,
+        1135,
+        770
+      ],
+      "found": false,
+      "false_match_count": 1,
+      "best_bbox_iou": 0.0,
+      "detections": [
+        {
+          "text": "=",
+          "bbox": [
+            533,
+            302,
+            547,
+            303
+          ],
+          "confidence": 95.662117
+        }
+      ]
+    },
+    {
+      "frame": "disp-big_closed_20261003_02",
+      "scale": "100%",
+      "elapsed_ms": 172.0,
+      "automation_id": "equalButton",
+      "expected_glyph": "=",
+      "bbox": [
+        1014,
+        735,
+        1135,
+        770
+      ],
+      "found": false,
+      "false_match_count": 2,
+      "best_bbox_iou": 0.0,
+      "detections": [
+        {
+          "text": "=",
+          "bbox": [
+            533,
+            302,
+            547,
+            303
+          ],
+          "confidence": 95.662117
+        },
+        {
+          "text": "=",
+          "bbox": [
+            511,
+            772,
+            536,
+            780
+          ],
+          "confidence": 55.226631
+        }
+      ]
+    },
+    {
+      "frame": "disp-big_closed_20261003_03",
+      "scale": "125%",
+      "elapsed_ms": 203.0,
+      "automation_id": "equalButton",
+      "expected_glyph": "=",
+      "bbox": [
+        861,
+        786,
+        999,
+        829
+      ],
+      "found": false,
+      "false_match_count": 2,
+      "best_bbox_iou": 0.0,
+      "detections": [
+        {
+          "text": "=",
+          "bbox": [
+            1041,
+            258,
+            1061,
+            262
+          ],
+          "confidence": 67.639069
+        },
+        {
+          "text": "=",
+          "bbox": [
+            772,
+            836,
+            783,
+            842
+          ],
+          "confidence": 60.324863
+        }
+      ]
+    },
+    {
+      "frame": "disp-frac_closed_20261003_01",
+      "scale": "100%",
+      "elapsed_ms": 187.0,
+      "automation_id": "equalButton",
+      "expected_glyph": "=",
+      "bbox": [
+        1014,
+        735,
+        1135,
+        770
+      ],
+      "found": false,
+      "false_match_count": 0,
+      "best_bbox_iou": 0.0,
+      "detections": []
+    },
+    {
+      "frame": "disp-frac_closed_20261003_02",
+      "scale": "125%",
+      "elapsed_ms": 219.0,
+      "automation_id": "equalButton",
+      "expected_glyph": "=",
+      "bbox": [
+        861,
+        786,
+        999,
+        829
+      ],
+      "found": false,
+      "false_match_count": 3,
+      "best_bbox_iou": 0.0,
+      "detections": [
+        {
+          "text": "=",
+          "bbox": [
+            307,
+            240,
+            325,
+            241
+          ],
+          "confidence": 96.79258
+        },
+        {
+          "text": "=",
+          "bbox": [
+            307,
+            245,
+            325,
+            246
+          ],
+          "confidence": 92.698792
+        },
+        {
+          "text": "=",
+          "bbox": [
+            1041,
+            258,
+            1061,
+            262
+          ],
+          "confidence": 67.639069
+        }
+      ]
+    },
+    {
+      "frame": "disp-neg_closed_20261003_01",
+      "scale": "100%",
+      "elapsed_ms": 172.0,
+      "automation_id": "equalButton",
+      "expected_glyph": "=",
+      "bbox": [
+        1014,
+        735,
+        1135,
+        770
+      ],
+      "found": false,
+      "false_match_count": 2,
+      "best_bbox_iou": 0.0,
+      "detections": [
+        {
+          "text": "=",
+          "bbox": [
+            533,
+            302,
+            547,
+            303
+          ],
+          "confidence": 95.662117
+        },
+        {
+          "text": "=",
+          "bbox": [
+            511,
+            771,
+            536,
+            780
+          ],
+          "confidence": 55.226631
+        }
+      ]
+    },
+    {
+      "frame": "disp-neg_closed_20261003_02",
+      "scale": "125%",
+      "elapsed_ms": 172.0,
+      "automation_id": "equalButton",
+      "expected_glyph": "=",
+      "bbox": [
+        861,
+        786,
+        999,
+        829
+      ],
+      "found": false,
+      "false_match_count": 1,
+      "best_bbox_iou": 0.0,
+      "detections": [
+        {
+          "text": "=",
+          "bbox": [
+            1041,
+            258,
+            1061,
+            262
+          ],
+          "confidence": 67.639069
+        }
+      ]
+    },
+    {
+      "frame": "flyout-open_disp-frac_20261003_01",
+      "scale": "100%",
+      "elapsed_ms": 187.0,
+      "automation_id": "equalButton",
+      "expected_glyph": "=",
+      "bbox": [
+        1054,
+        660,
+        1175,
+        695
+      ],
+      "found": false,
+      "false_match_count": 1,
+      "best_bbox_iou": 0.0,
+      "detections": [
+        {
+          "text": "=",
+          "bbox": [
+            1470,
+            256,
+            1480,
+            284
+          ],
+          "confidence": 77.109344
+        }
+      ]
+    },
+    {
+      "frame": "flyout-open_disp-frac_20261003_02",
+      "scale": "125%",
+      "elapsed_ms": 203.0,
+      "automation_id": "equalButton",
+      "expected_glyph": "=",
+      "bbox": [
+        1244,
+        850,
+        1382,
+        893
+      ],
+      "found": false,
+      "false_match_count": 0,
+      "best_bbox_iou": 0.0,
+      "detections": []
+    },
+    {
+      "frame": "flyout-open_disp0_20261003_01",
+      "scale": "100%",
+      "elapsed_ms": 172.0,
+      "automation_id": "hypShiftButton",
+      "expected_glyph": "hyp",
+      "bbox": [
+        977,
+        360,
+        1040,
+        406
+      ],
+      "found": true,
+      "false_match_count": 0,
+      "best_bbox_iou": 0.0745,
+      "detections": [
+        {
+          "text": "hyp.",
+          "bbox": [
+            1000,
+            379,
+            1018,
+            391
+          ],
+          "confidence": 62.427258
+        }
+      ]
+    },
+    {
+      "frame": "flyout-open_disp0_20261003_01",
+      "scale": "100%",
+      "elapsed_ms": 172.0,
+      "automation_id": "equalButton",
+      "expected_glyph": "=",
+      "bbox": [
+        1467,
+        534,
+        1588,
+        569
+      ],
+      "found": false,
+      "false_match_count": 1,
+      "best_bbox_iou": 0.0,
+      "detections": [
+        {
+          "text": "=",
+          "bbox": [
+            986,
+            101,
+            1000,
+            102
+          ],
+          "confidence": 95.452271
+        }
+      ]
+    },
+    {
+      "frame": "flyout-open_disp0_20261003_02",
+      "scale": "125%",
+      "elapsed_ms": 203.0,
+      "automation_id": "hypShiftButton",
+      "expected_glyph": "hyp",
+      "bbox": [
+        296,
+        568,
+        375,
+        626
+      ],
+      "found": true,
+      "false_match_count": 0,
+      "best_bbox_iou": 0.0703,
+      "detections": [
+        {
+          "text": "hyp",
+          "bbox": [
+            324,
+            592,
+            347,
+            606
+          ],
+          "confidence": 94.465363
+        }
+      ]
+    },
+    {
+      "frame": "flyout-open_disp0_20261003_02",
+      "scale": "125%",
+      "elapsed_ms": 203.0,
+      "automation_id": "cosButton",
+      "expected_glyph": "cos",
+      "bbox": [
+        457,
+        508,
+        536,
+        566
+      ],
+      "found": true,
+      "false_match_count": 0,
+      "best_bbox_iou": 0.0367,
+      "detections": [
+        {
+          "text": "cos",
+          "bbox": [
+            487,
+            535,
+            508,
+            543
+          ],
+          "confidence": 96.420891
+        }
+      ]
+    },
+    {
+      "frame": "flyout-open_disp0_20261003_02",
+      "scale": "125%",
+      "elapsed_ms": 203.0,
+      "automation_id": "trigButton",
+      "expected_glyph": "Тригонометрия",
+      "bbox": [
+        291,
+        456,
+        473,
+        502
+      ],
+      "found": true,
+      "false_match_count": 0,
+      "best_bbox_iou": 0.1773,
+      "detections": [
+        {
+          "text": "Тригонометрия",
+          "bbox": [
+            331,
+            473,
+            437,
+            487
+          ],
+          "confidence": 85.080109
+        }
+      ]
+    },
+    {
+      "frame": "flyout-open_disp0_20261003_02",
+      "scale": "125%",
+      "elapsed_ms": 203.0,
+      "automation_id": "equalButton",
+      "expected_glyph": "=",
+      "bbox": [
+        861,
+        786,
+        999,
+        829
+      ],
+      "found": false,
+      "false_match_count": 1,
+      "best_bbox_iou": 0.0,
+      "detections": [
+        {
+          "text": "=",
+          "bbox": [
+            1041,
+            258,
+            1061,
+            262
+          ],
+          "confidence": 67.639069
+        }
+      ]
+    },
+    {
+      "frame": "hyp-off-flyout_20261004_01",
+      "scale": "100%",
+      "elapsed_ms": 188.0,
+      "automation_id": "trigShiftButton",
+      "expected_glyph": "2nd",
+      "bbox": [
+        16,
+        532,
+        79,
+        578
+      ],
+      "found": false,
+      "false_match_count": 0,
+      "best_bbox_iou": 0.0,
+      "detections": []
+    },
+    {
+      "frame": "hyp-off-flyout_20261004_01",
+      "scale": "100%",
+      "elapsed_ms": 188.0,
+      "automation_id": "hypShiftButton",
+      "expected_glyph": "hyp",
+      "bbox": [
+        16,
+        580,
+        79,
+        626
+      ],
+      "found": true,
+      "false_match_count": 0,
+      "best_bbox_iou": 0.0745,
+      "detections": [
+        {
+          "text": "hyp.",
+          "bbox": [
+            39,
+            599,
+            57,
+            611
+          ],
+          "confidence": 63.979298
+        }
+      ]
+    },
+    {
+      "frame": "hyp-off-flyout_20261004_01",
+      "scale": "100%",
+      "elapsed_ms": 188.0,
+      "automation_id": "equalButton",
+      "expected_glyph": "=",
+      "bbox": [
+        648,
+        809,
+        804,
+        853
+      ],
+      "found": false,
+      "false_match_count": 0,
+      "best_bbox_iou": 0.0,
+      "detections": []
+    },
+    {
+      "frame": "hyp-off-flyout_20261004_02",
+      "scale": "125%",
+      "elapsed_ms": 250.0,
+      "automation_id": "trigShiftButton",
+      "expected_glyph": "2nd",
+      "bbox": [
+        19,
+        612,
+        98,
+        670
+      ],
+      "found": false,
+      "false_match_count": 0,
+      "best_bbox_iou": 0.0,
+      "detections": []
+    },
+    {
+      "frame": "hyp-off-flyout_20261004_02",
+      "scale": "125%",
+      "elapsed_ms": 250.0,
+      "automation_id": "hypShiftButton",
+      "expected_glyph": "hyp",
+      "bbox": [
+        19,
+        672,
+        98,
+        730
+      ],
+      "found": true,
+      "false_match_count": 0,
+      "best_bbox_iou": 0.0703,
+      "detections": [
+        {
+          "text": "hyp",
+          "bbox": [
+            47,
+            696,
+            70,
+            710
+          ],
+          "confidence": 94.887856
+        }
+      ]
+    },
+    {
+      "frame": "hyp-off-flyout_20261004_02",
+      "scale": "125%",
+      "elapsed_ms": 250.0,
+      "automation_id": "equalButton",
+      "expected_glyph": "=",
+      "bbox": [
+        810,
+        957,
+        1005,
+        1013
+      ],
+      "found": false,
+      "false_match_count": 2,
+      "best_bbox_iou": 0.0,
+      "detections": [
+        {
+          "text": "=",
+          "bbox": [
+            30,
+            260,
+            48,
+            261
+          ],
+          "confidence": 95.911613
+        },
+        {
+          "text": "=",
+          "bbox": [
+            1048,
+            273,
+            1068,
+            277
+          ],
+          "confidence": 67.639069
+        }
+      ]
+    },
+    {
+      "frame": "hyp-on_flyout_20261003_01",
+      "scale": "100%",
+      "elapsed_ms": 187.0,
+      "automation_id": "hypShiftButton",
+      "expected_glyph": "hyp",
+      "bbox": [
+        564,
+        486,
+        627,
+        532
+      ],
+      "found": false,
+      "false_match_count": 0,
+      "best_bbox_iou": 0.0,
+      "detections": []
+    },
+    {
+      "frame": "hyp-on_flyout_20261003_01",
+      "scale": "100%",
+      "elapsed_ms": 187.0,
+      "automation_id": "equalButton",
+      "expected_glyph": "=",
+      "bbox": [
+        1054,
+        660,
+        1175,
+        695
+      ],
+      "found": false,
+      "false_match_count": 1,
+      "best_bbox_iou": 0.0,
+      "detections": [
+        {
+          "text": "=",
+          "bbox": [
+            573,
+            227,
+            587,
+            228
+          ],
+          "confidence": 95.643341
+        }
+      ]
+    },
+    {
+      "frame": "hyp-on_flyout_20261003_02",
+      "scale": "125%",
+      "elapsed_ms": 188.0,
+      "automation_id": "equalButton",
+      "expected_glyph": "=",
+      "bbox": [
+        1244,
+        850,
+        1382,
+        893
+      ],
+      "found": false,
+      "false_match_count": 0,
+      "best_bbox_iou": 0.0,
+      "detections": []
+    },
+    {
+      "frame": "nav-open_disp0_20261003_01",
+      "scale": "100%",
+      "elapsed_ms": 218.0,
+      "automation_id": "Scientific",
+      "expected_glyph": "Инженерный",
+      "bbox": [
+        973,
+        199,
+        1221,
+        235
+      ],
+      "found": true,
+      "false_match_count": 0,
+      "best_bbox_iou": 0.1223,
+      "detections": [
+        {
+          "text": "Инженерный",
+          "bbox": [
+            1018,
+            213,
+            1102,
+            226
+          ],
+          "confidence": 92.56041
+        }
+      ]
+    },
+    {
+      "frame": "nav-open_disp0_20261003_01",
+      "scale": "100%",
+      "elapsed_ms": 218.0,
+      "automation_id": "equalButton",
+      "expected_glyph": "=",
+      "bbox": [
+        1467,
+        534,
+        1588,
+        569
+      ],
+      "found": false,
+      "false_match_count": 0,
+      "best_bbox_iou": 0.0,
+      "detections": []
+    },
+    {
+      "frame": "nav-open_disp0_20261003_02",
+      "scale": "125%",
+      "elapsed_ms": 250.0,
+      "automation_id": "Scientific",
+      "expected_glyph": "Инженерный",
+      "bbox": [
+        291,
+        367,
+        601,
+        412
+      ],
+      "found": true,
+      "false_match_count": 0,
+      "best_bbox_iou": 0.128,
+      "detections": [
+        {
+          "text": "Инженерный",
+          "bbox": [
+            348,
+            384,
+            453,
+            401
+          ],
+          "confidence": 96.052116
+        }
+      ]
+    },
+    {
+      "frame": "nav-open_disp0_20261003_02",
+      "scale": "125%",
+      "elapsed_ms": 250.0,
+      "automation_id": "equalButton",
+      "expected_glyph": "=",
+      "bbox": [
+        861,
+        786,
+        999,
+        829
+      ],
+      "found": false,
+      "false_match_count": 1,
+      "best_bbox_iou": 0.0,
+      "detections": [
+        {
+          "text": "=",
+          "bbox": [
+            1041,
+            258,
+            1061,
+            262
+          ],
+          "confidence": 67.639069
+        }
+      ]
+    },
+    {
+      "frame": "panel-open_disp-big_20261003_01",
+      "scale": "100%",
+      "elapsed_ms": 235.0,
+      "automation_id": "equalButton",
+      "expected_glyph": "=",
+      "bbox": [
+        1175,
+        510,
+        1286,
+        545
+      ],
+      "found": false,
+      "false_match_count": 0,
+      "best_bbox_iou": 0.0,
+      "detections": []
+    },
+    {
+      "frame": "panel-open_disp-big_20261003_02",
+      "scale": "125%",
+      "elapsed_ms": 250.0,
+      "automation_id": "equalButton",
+      "expected_glyph": "=",
+      "bbox": [
+        1244,
+        850,
+        1382,
+        893
+      ],
+      "found": false,
+      "false_match_count": 0,
+      "best_bbox_iou": 0.0,
+      "detections": []
+    },
+    {
+      "frame": "panel-open_flyout-closed_20261003_01",
+      "scale": "100%",
+      "elapsed_ms": 234.0,
+      "automation_id": "equalButton",
+      "expected_glyph": "=",
+      "bbox": [
+        1054,
+        660,
+        1175,
+        695
+      ],
+      "found": false,
+      "false_match_count": 1,
+      "best_bbox_iou": 0.0,
+      "detections": [
+        {
+          "text": "=",
+          "bbox": [
+            1470,
+            256,
+            1480,
+            284
+          ],
+          "confidence": 77.109344
+        }
+      ]
+    },
+    {
+      "frame": "panel-open_flyout-closed_20261003_02",
+      "scale": "125%",
+      "elapsed_ms": 250.0,
+      "automation_id": "equalButton",
+      "expected_glyph": "=",
+      "bbox": [
+        1244,
+        850,
+        1382,
+        893
+      ],
+      "found": false,
+      "false_match_count": 0,
+      "best_bbox_iou": 0.0,
+      "detections": []
+    },
+    {
+      "frame": "panel-open_flyout-closed_20261003_03",
+      "scale": "100%",
+      "elapsed_ms": 203.0,
+      "automation_id": "equalButton",
+      "expected_glyph": "=",
+      "bbox": [
+        1464,
+        685,
+        1575,
+        720
+      ],
+      "found": false,
+      "false_match_count": 0,
+      "best_bbox_iou": 0.0,
+      "detections": []
+    },
+    {
+      "frame": "pos-left_closed_20261003_01",
+      "scale": "100%",
+      "elapsed_ms": 157.0,
+      "automation_id": "equalButton",
+      "expected_glyph": "=",
+      "bbox": [
+        507,
+        497,
+        628,
+        532
+      ],
+      "found": false,
+      "false_match_count": 1,
+      "best_bbox_iou": 0.0,
+      "detections": [
+        {
+          "text": "=",
+          "bbox": [
+            26,
+            64,
+            40,
+            65
+          ],
+          "confidence": 94.910217
+        }
+      ]
+    },
+    {
+      "frame": "pos-left_closed_20261003_02",
+      "scale": "125%",
+      "elapsed_ms": 203.0,
+      "automation_id": "equalButton",
+      "expected_glyph": "=",
+      "bbox": [
+        586,
+        621,
+        724,
+        664
+      ],
+      "found": false,
+      "false_match_count": 1,
+      "best_bbox_iou": 0.0,
+      "detections": [
+        {
+          "text": "=",
+          "bbox": [
+            766,
+            93,
+            786,
+            97
+          ],
+          "confidence": 86.787079
+        }
+      ]
+    },
+    {
+      "frame": "pos-right_closed_20261003_02",
+      "scale": "125%",
+      "elapsed_ms": 188.0,
+      "automation_id": "equalButton",
+      "expected_glyph": "=",
+      "bbox": [
+        1351,
+        973,
+        1489,
+        1016
+      ],
+      "found": false,
+      "false_match_count": 1,
+      "best_bbox_iou": 0.0,
+      "detections": [
+        {
+          "text": "=",
+          "bbox": [
+            1531,
+            445,
+            1551,
+            449
+          ],
+          "confidence": 67.639069
+        }
+      ]
+    },
+    {
+      "frame": "probe-frame_20261003_01",
+      "scale": "100%",
+      "elapsed_ms": 157.0,
+      "automation_id": "equalButton",
+      "expected_glyph": "=",
+      "bbox": [
+        1467,
+        534,
+        1588,
+        569
+      ],
+      "found": false,
+      "false_match_count": 1,
+      "best_bbox_iou": 0.0,
+      "detections": [
+        {
+          "text": "=",
+          "bbox": [
+            986,
+            101,
+            1000,
+            102
+          ],
+          "confidence": 95.452271
+        }
+      ]
+    },
+    {
+      "frame": "rad-on_closed_20261003_01",
+      "scale": "100%",
+      "elapsed_ms": 172.0,
+      "automation_id": "radButton",
+      "expected_glyph": "RAD",
+      "bbox": [
+        560,
+        319,
+        638,
+        353
+      ],
+      "found": true,
+      "false_match_count": 0,
+      "best_bbox_iou": 0.0814,
+      "detections": [
+        {
+          "text": "RAD",
+          "bbox": [
+            587,
+            333,
+            611,
+            342
+          ],
+          "confidence": 92.143761
+        }
+      ]
+    },
+    {
+      "frame": "rad-on_closed_20261003_01",
+      "scale": "100%",
+      "elapsed_ms": 172.0,
+      "automation_id": "equalButton",
+      "expected_glyph": "=",
+      "bbox": [
+        1054,
+        660,
+        1175,
+        695
+      ],
+      "found": false,
+      "false_match_count": 1,
+      "best_bbox_iou": 0.0,
+      "detections": [
+        {
+          "text": "=",
+          "bbox": [
+            573,
+            227,
+            587,
+            228
+          ],
+          "confidence": 95.643341
+        }
+      ]
+    },
+    {
+      "frame": "rad-on_closed_20261003_02",
+      "scale": "125%",
+      "elapsed_ms": 203.0,
+      "automation_id": "equalButton",
+      "expected_glyph": "=",
+      "bbox": [
+        1244,
+        850,
+        1382,
+        893
+      ],
+      "found": false,
+      "false_match_count": 0,
+      "best_bbox_iou": 0.0,
+      "detections": []
+    },
+    {
+      "frame": "rad-on_closed_20261003_03",
+      "scale": "125%",
+      "elapsed_ms": 203.0,
+      "automation_id": "equalButton",
+      "expected_glyph": "=",
+      "bbox": [
+        1244,
+        850,
+        1382,
+        893
+      ],
+      "found": false,
+      "false_match_count": 0,
+      "best_bbox_iou": 0.0,
+      "detections": []
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "frame": "hard-negative-live_20261118_04",
+  "captured_at": "2026-11-18T20:59:14+05:00",
+  "sample_type": "hard_negative_full_screen",
+  "ground_truth": "браузер, плотная страница",
+  "foreground_is_calculator": false,
+  "foreground_title": "Вся почта - game1325775@gmail.com - Gmail и еще 2 страницы — Личный: Microsoft​ Edge",
+  "foreground_process": "msedge.exe",
+  "screen_size": [
+    1920,
+    1080
+  ],
+  "detector": "find_equals_buttons",
+  "detections": [],
+  "notes": "captured by tools/capture_negative.py (read-only)"
+}

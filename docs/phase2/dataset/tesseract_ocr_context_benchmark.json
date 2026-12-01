@@ -1,0 +1,590 @@
+{
+  "benchmark": "Tesseract",
+  "tesseract_version": "tesseract v5.5.3.20260724",
+  "language": "eng",
+  "page_segmentation_mode": 7,
+  "created_at": "2026-10-03T02:46:00+05:00",
+  "normalization": "remove whitespace and normalize Unicode minus to ASCII hyphen; preserve digits, signs, and decimal separators",
+  "frame_count": 24,
+  "exact_match_count": 24,
+  "exact_match_rate": 1.0,
+  "mean_character_error_rate": 0.0,
+  "results": [
+    {
+      "frame": "base_closed_disp0_20261003_01",
+      "scale": "100%",
+      "ground_truth_display_text": "0",
+      "ground_truth_normalized": "0",
+      "value_source": "CurrentName numeric fallback",
+      "crop_bbox_local": [
+        969,
+        145,
+        1592,
+        192
+      ],
+      "ocr_crop_bbox_local": [
+        1474,
+        145,
+        1592,
+        192
+      ],
+      "ocr_crop_upscale": 3,
+      "ocr_text": "0",
+      "ocr_normalized": "0",
+      "exact_match_normalized": true,
+      "character_error_rate": 0.0
+    },
+    {
+      "frame": "base_closed_disp0_20261003_02",
+      "scale": "125%",
+      "ground_truth_display_text": "0",
+      "ground_truth_normalized": "0",
+      "value_source": "CurrentName numeric fallback",
+      "crop_bbox_local": [
+        286,
+        300,
+        1004,
+        359
+      ],
+      "ocr_crop_bbox_local": [
+        856,
+        300,
+        1004,
+        359
+      ],
+      "ocr_crop_upscale": 3,
+      "ocr_text": "0",
+      "ocr_normalized": "0",
+      "exact_match_normalized": true,
+      "character_error_rate": 0.0
+    },
+    {
+      "frame": "disp-frac_closed_20261003_01",
+      "scale": "100%",
+      "ground_truth_display_text": "0,76604444311897803520239265055542",
+      "ground_truth_normalized": "0,76604444311897803520239265055542",
+      "value_source": "CurrentName numeric fallback",
+      "crop_bbox_local": [
+        516,
+        346,
+        1139,
+        393
+      ],
+      "ocr_crop_bbox_local": [
+        516,
+        346,
+        1139,
+        393
+      ],
+      "ocr_crop_upscale": 3,
+      "ocr_text": "0,76604444311897803520239265055542",
+      "ocr_normalized": "0,76604444311897803520239265055542",
+      "exact_match_normalized": true,
+      "character_error_rate": 0.0
+    },
+    {
+      "frame": "disp-frac_closed_20261003_02",
+      "scale": "125%",
+      "ground_truth_display_text": "0,76604444311897803520239265055542",
+      "ground_truth_normalized": "0,76604444311897803520239265055542",
+      "value_source": "CurrentName numeric fallback",
+      "crop_bbox_local": [
+        286,
+        300,
+        1004,
+        359
+      ],
+      "ocr_crop_bbox_local": [
+        286,
+        300,
+        1004,
+        359
+      ],
+      "ocr_crop_upscale": 3,
+      "ocr_text": "0,76604444311897803520239265055542",
+      "ocr_normalized": "0,76604444311897803520239265055542",
+      "exact_match_normalized": true,
+      "character_error_rate": 0.0
+    },
+    {
+      "frame": "disp-neg_closed_20261003_01",
+      "scale": "100%",
+      "ground_truth_display_text": "-5",
+      "ground_truth_normalized": "-5",
+      "value_source": "CurrentName numeric fallback",
+      "crop_bbox_local": [
+        516,
+        346,
+        1139,
+        393
+      ],
+      "ocr_crop_bbox_local": [
+        1021,
+        346,
+        1139,
+        393
+      ],
+      "ocr_crop_upscale": 3,
+      "ocr_text": "-5",
+      "ocr_normalized": "-5",
+      "exact_match_normalized": true,
+      "character_error_rate": 0.0
+    },
+    {
+      "frame": "disp-neg_closed_20261003_02",
+      "scale": "125%",
+      "ground_truth_display_text": "-5",
+      "ground_truth_normalized": "-5",
+      "value_source": "CurrentName numeric fallback",
+      "crop_bbox_local": [
+        286,
+        300,
+        1004,
+        359
+      ],
+      "ocr_crop_bbox_local": [
+        856,
+        300,
+        1004,
+        359
+      ],
+      "ocr_crop_upscale": 3,
+      "ocr_text": "-5",
+      "ocr_normalized": "-5",
+      "exact_match_normalized": true,
+      "character_error_rate": 0.0
+    },
+    {
+      "frame": "disp-big_closed_20261003_01",
+      "scale": "100%",
+      "ground_truth_display_text": "1 234 567",
+      "ground_truth_normalized": "1234567",
+      "value_source": "CurrentName numeric fallback",
+      "crop_bbox_local": [
+        516,
+        346,
+        1139,
+        393
+      ],
+      "ocr_crop_bbox_local": [
+        901,
+        346,
+        1139,
+        393
+      ],
+      "ocr_crop_upscale": 3,
+      "ocr_text": "1234 567",
+      "ocr_normalized": "1234567",
+      "exact_match_normalized": true,
+      "character_error_rate": 0.0
+    },
+    {
+      "frame": "disp-big_closed_20261003_03",
+      "scale": "125%",
+      "ground_truth_display_text": "1 234 567",
+      "ground_truth_normalized": "1234567",
+      "value_source": "CurrentName numeric fallback",
+      "crop_bbox_local": [
+        286,
+        300,
+        1004,
+        359
+      ],
+      "ocr_crop_bbox_local": [
+        705,
+        300,
+        1004,
+        359
+      ],
+      "ocr_crop_upscale": 3,
+      "ocr_text": "1 234 567",
+      "ocr_normalized": "1234567",
+      "exact_match_normalized": true,
+      "character_error_rate": 0.0
+    },
+    {
+      "frame": "nav-open_disp0_20261003_01",
+      "scale": "100%",
+      "ground_truth_display_text": "0",
+      "ground_truth_normalized": "0",
+      "value_source": "CurrentName numeric fallback",
+      "crop_bbox_local": [
+        969,
+        145,
+        1592,
+        192
+      ],
+      "ocr_crop_bbox_local": [
+        1474,
+        145,
+        1592,
+        192
+      ],
+      "ocr_crop_upscale": 3,
+      "ocr_text": "0",
+      "ocr_normalized": "0",
+      "exact_match_normalized": true,
+      "character_error_rate": 0.0
+    },
+    {
+      "frame": "flyout-open_disp0_20261003_01",
+      "scale": "100%",
+      "ground_truth_display_text": "0",
+      "ground_truth_normalized": "0",
+      "value_source": "CurrentName numeric fallback",
+      "crop_bbox_local": [
+        969,
+        145,
+        1592,
+        192
+      ],
+      "ocr_crop_bbox_local": [
+        1474,
+        145,
+        1592,
+        192
+      ],
+      "ocr_crop_upscale": 3,
+      "ocr_text": "0",
+      "ocr_normalized": "0",
+      "exact_match_normalized": true,
+      "character_error_rate": 0.0
+    },
+    {
+      "frame": "flyout-open_disp-frac_20261003_01",
+      "scale": "100%",
+      "ground_truth_display_text": "0,76604444311897803520239265055542",
+      "ground_truth_normalized": "0,76604444311897803520239265055542",
+      "value_source": "CurrentName numeric fallback",
+      "crop_bbox_local": [
+        556,
+        271,
+        1179,
+        318
+      ],
+      "ocr_crop_bbox_local": [
+        556,
+        271,
+        1179,
+        318
+      ],
+      "ocr_crop_upscale": 3,
+      "ocr_text": "0,76604444311897803520239265055542",
+      "ocr_normalized": "0,76604444311897803520239265055542",
+      "exact_match_normalized": true,
+      "character_error_rate": 0.0
+    },
+    {
+      "frame": "2nd-on_flyout_20261003_01",
+      "scale": "100%",
+      "ground_truth_display_text": "0",
+      "ground_truth_normalized": "0",
+      "value_source": "CurrentName numeric fallback",
+      "crop_bbox_local": [
+        556,
+        271,
+        1179,
+        318
+      ],
+      "ocr_crop_bbox_local": [
+        1061,
+        271,
+        1179,
+        318
+      ],
+      "ocr_crop_upscale": 3,
+      "ocr_text": "0",
+      "ocr_normalized": "0",
+      "exact_match_normalized": true,
+      "character_error_rate": 0.0
+    },
+    {
+      "frame": "hyp-on_flyout_20261003_01",
+      "scale": "100%",
+      "ground_truth_display_text": "0",
+      "ground_truth_normalized": "0",
+      "value_source": "CurrentName numeric fallback",
+      "crop_bbox_local": [
+        556,
+        271,
+        1179,
+        318
+      ],
+      "ocr_crop_bbox_local": [
+        1061,
+        271,
+        1179,
+        318
+      ],
+      "ocr_crop_upscale": 3,
+      "ocr_text": "0",
+      "ocr_normalized": "0",
+      "exact_match_normalized": true,
+      "character_error_rate": 0.0
+    },
+    {
+      "frame": "rad-on_closed_20261003_01",
+      "scale": "100%",
+      "ground_truth_display_text": "0",
+      "ground_truth_normalized": "0",
+      "value_source": "CurrentName numeric fallback",
+      "crop_bbox_local": [
+        556,
+        271,
+        1179,
+        318
+      ],
+      "ocr_crop_bbox_local": [
+        1061,
+        271,
+        1179,
+        318
+      ],
+      "ocr_crop_upscale": 3,
+      "ocr_text": "0",
+      "ocr_normalized": "0",
+      "exact_match_normalized": true,
+      "character_error_rate": 0.0
+    },
+    {
+      "frame": "panel-open_flyout-closed_20261003_03",
+      "scale": "100%",
+      "ground_truth_display_text": "0",
+      "ground_truth_normalized": "0",
+      "value_source": "CurrentName numeric fallback",
+      "crop_bbox_local": [
+        1006,
+        296,
+        1579,
+        343
+      ],
+      "ocr_crop_bbox_local": [
+        1461,
+        296,
+        1579,
+        343
+      ],
+      "ocr_crop_upscale": 3,
+      "ocr_text": "0",
+      "ocr_normalized": "0",
+      "exact_match_normalized": true,
+      "character_error_rate": 0.0
+    },
+    {
+      "frame": "panel-open_disp-big_20261003_01",
+      "scale": "100%",
+      "ground_truth_display_text": "1 234 567",
+      "ground_truth_normalized": "1234567",
+      "value_source": "CurrentName numeric fallback",
+      "crop_bbox_local": [
+        717,
+        121,
+        1290,
+        168
+      ],
+      "ocr_crop_bbox_local": [
+        1052,
+        121,
+        1290,
+        168
+      ],
+      "ocr_crop_upscale": 3,
+      "ocr_text": "1234 567",
+      "ocr_normalized": "1234567",
+      "exact_match_normalized": true,
+      "character_error_rate": 0.0
+    },
+    {
+      "frame": "nav-open_disp0_20261003_02",
+      "scale": "125%",
+      "ground_truth_display_text": "0",
+      "ground_truth_normalized": "0",
+      "value_source": "CurrentName numeric fallback",
+      "crop_bbox_local": [
+        286,
+        300,
+        1004,
+        359
+      ],
+      "ocr_crop_bbox_local": [
+        856,
+        300,
+        1004,
+        359
+      ],
+      "ocr_crop_upscale": 3,
+      "ocr_text": "0",
+      "ocr_normalized": "0",
+      "exact_match_normalized": true,
+      "character_error_rate": 0.0
+    },
+    {
+      "frame": "flyout-open_disp0_20261003_02",
+      "scale": "125%",
+      "ground_truth_display_text": "0",
+      "ground_truth_normalized": "0",
+      "value_source": "CurrentName numeric fallback",
+      "crop_bbox_local": [
+        286,
+        300,
+        1004,
+        359
+      ],
+      "ocr_crop_bbox_local": [
+        856,
+        300,
+        1004,
+        359
+      ],
+      "ocr_crop_upscale": 3,
+      "ocr_text": "0",
+      "ocr_normalized": "0",
+      "exact_match_normalized": true,
+      "character_error_rate": 0.0
+    },
+    {
+      "frame": "flyout-open_disp-frac_20261003_02",
+      "scale": "125%",
+      "ground_truth_display_text": "0,76604444311897803520239265055542",
+      "ground_truth_normalized": "0,76604444311897803520239265055542",
+      "value_source": "CurrentName numeric fallback",
+      "crop_bbox_local": [
+        669,
+        364,
+        1387,
+        423
+      ],
+      "ocr_crop_bbox_local": [
+        669,
+        364,
+        1387,
+        423
+      ],
+      "ocr_crop_upscale": 3,
+      "ocr_text": "0,7660444431189 7803520239265055542",
+      "ocr_normalized": "0,76604444311897803520239265055542",
+      "exact_match_normalized": true,
+      "character_error_rate": 0.0
+    },
+    {
+      "frame": "2nd-on_flyout_20261003_02",
+      "scale": "125%",
+      "ground_truth_display_text": "0",
+      "ground_truth_normalized": "0",
+      "value_source": "CurrentName numeric fallback",
+      "crop_bbox_local": [
+        669,
+        364,
+        1387,
+        423
+      ],
+      "ocr_crop_bbox_local": [
+        1239,
+        364,
+        1387,
+        423
+      ],
+      "ocr_crop_upscale": 3,
+      "ocr_text": "0",
+      "ocr_normalized": "0",
+      "exact_match_normalized": true,
+      "character_error_rate": 0.0
+    },
+    {
+      "frame": "hyp-on_flyout_20261003_02",
+      "scale": "125%",
+      "ground_truth_display_text": "0",
+      "ground_truth_normalized": "0",
+      "value_source": "CurrentName numeric fallback",
+      "crop_bbox_local": [
+        669,
+        364,
+        1387,
+        423
+      ],
+      "ocr_crop_bbox_local": [
+        1239,
+        364,
+        1387,
+        423
+      ],
+      "ocr_crop_upscale": 3,
+      "ocr_text": "0",
+      "ocr_normalized": "0",
+      "exact_match_normalized": true,
+      "character_error_rate": 0.0
+    },
+    {
+      "frame": "rad-on_closed_20261003_02",
+      "scale": "125%",
+      "ground_truth_display_text": "0",
+      "ground_truth_normalized": "0",
+      "value_source": "CurrentName numeric fallback",
+      "crop_bbox_local": [
+        669,
+        364,
+        1387,
+        423
+      ],
+      "ocr_crop_bbox_local": [
+        1239,
+        364,
+        1387,
+        423
+      ],
+      "ocr_crop_upscale": 3,
+      "ocr_text": "0",
+      "ocr_normalized": "0",
+      "exact_match_normalized": true,
+      "character_error_rate": 0.0
+    },
+    {
+      "frame": "panel-open_flyout-closed_20261003_02",
+      "scale": "125%",
+      "ground_truth_display_text": "0",
+      "ground_truth_normalized": "0",
+      "value_source": "CurrentName numeric fallback",
+      "crop_bbox_local": [
+        669,
+        364,
+        1387,
+        423
+      ],
+      "ocr_crop_bbox_local": [
+        1239,
+        364,
+        1387,
+        423
+      ],
+      "ocr_crop_upscale": 3,
+      "ocr_text": "0",
+      "ocr_normalized": "0",
+      "exact_match_normalized": true,
+      "character_error_rate": 0.0
+    },
+    {
+      "frame": "panel-open_disp-big_20261003_02",
+      "scale": "125%",
+      "ground_truth_display_text": "1 234 567",
+      "ground_truth_normalized": "1234567",
+      "value_source": "CurrentName numeric fallback",
+      "crop_bbox_local": [
+        669,
+        364,
+        1387,
+        423
+      ],
+      "ocr_crop_bbox_local": [
+        1088,
+        364,
+        1387,
+        423
+      ],
+      "ocr_crop_upscale": 3,
+      "ocr_text": "1 234 567",
+      "ocr_normalized": "1234567",
+      "exact_match_normalized": true,
+      "character_error_rate": 0.0
+    }
+  ]
+}

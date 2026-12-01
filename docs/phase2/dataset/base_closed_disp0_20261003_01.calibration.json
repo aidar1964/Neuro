@@ -1,0 +1,149 @@
+{
+  "protocol": {
+    "tolerance_px": 4.0,
+    "train_anchors": [
+      "TogglePaneButton",
+      "TitleBar",
+      "powerButton",
+      "logBaseEButton",
+      "equalButton"
+    ],
+    "control_anchors": [
+      "Close",
+      "MemoryLabel"
+    ],
+    "display_excluded": "the manually selected text center differs from the UIA display rectangle center",
+    "click_repeatability_px": 4.94,
+    "repeatability_is_absolute_accuracy": false
+  },
+  "window_image_local": [
+    961.0,
+    40.0,
+    1920.0,
+    581.0
+  ],
+  "train_span_px": {
+    "x": 825.0,
+    "y": 494.5
+  },
+  "affine": {
+    "x": {
+      "a": 0.206001,
+      "b": 850.515,
+      "train_max_residual_px": 361.22
+    },
+    "y": {
+      "a": 0.968726,
+      "b": -3.015,
+      "train_max_residual_px": 54.71
+    }
+  },
+  "control_residuals": [
+    {
+      "automation_id": "Close",
+      "residual_px": 648.82
+    },
+    {
+      "automation_id": "MemoryLabel",
+      "residual_px": 489.28
+    }
+  ],
+  "max_control_residual_px": 648.82,
+  "verdict": "B",
+  "verdict_boundary": "B: diagnostics-only; coherence does not filter frames",
+  "points": [
+    {
+      "automation_id": "TogglePaneButton",
+      "name": "Открыть навигацию",
+      "split": "train",
+      "uia_center_image_local": [
+        993.0,
+        97.0
+      ],
+      "manual_click_image_local": [
+        991.5428571428572,
+        100.11428571428571
+      ]
+    },
+    {
+      "automation_id": "TitleBar",
+      "name": "Калькулятор",
+      "split": "train",
+      "uia_center_image_local": [
+        1818.0,
+        57.0
+      ],
+      "manual_click_image_local": [
+        994.2857142857143,
+        56.228571428571435
+      ]
+    },
+    {
+      "automation_id": "powerButton",
+      "name": "\"X\" в степени",
+      "split": "train",
+      "uia_center_image_local": [
+        1033.5,
+        439.0
+      ],
+      "manual_click_image_local": [
+        1032.6857142857143,
+        367.54285714285714
+      ]
+    },
+    {
+      "automation_id": "logBaseEButton",
+      "name": "Натуральный логарифм",
+      "split": "train",
+      "uia_center_image_local": [
+        1033.5,
+        551.5
+      ],
+      "manual_click_image_local": [
+        1027.2,
+        554.0571428571429
+      ]
+    },
+    {
+      "automation_id": "equalButton",
+      "name": "Равно",
+      "split": "train",
+      "uia_center_image_local": [
+        1527.5,
+        551.5
+      ],
+      "manual_click_image_local": [
+        1526.4,
+        549.9428571428572
+      ]
+    },
+    {
+      "automation_id": "Close",
+      "name": "Закрыть Калькулятор",
+      "split": "control",
+      "uia_center_image_local": [
+        1889.0,
+        57.0
+      ],
+      "manual_click_image_local": [
+        1888.457142857143,
+        56.228571428571435
+      ]
+    },
+    {
+      "automation_id": "MemoryLabel",
+      "name": "Нет сохраненных элементов в памяти. Память",
+      "split": "control",
+      "uia_center_image_local": [
+        1701.5,
+        94.0
+      ],
+      "manual_click_image_local": [
+        1688.2285714285715,
+        133.02857142857144
+      ]
+    }
+  ],
+  "frame_png": "base_closed_disp0_20261003_01.png",
+  "calibrated_at": "2026-10-03T02:01:42+05:00"
+}

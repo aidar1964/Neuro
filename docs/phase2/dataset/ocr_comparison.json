@@ -1,0 +1,1065 @@
+{
+  "created_at": "2026-11-21T15:35:21+05:00",
+  "criteria": {
+    "button_replace_accuracy_pp": 10.0,
+    "button_replace_max_ms": 150.0,
+    "button_partial_max_ms": 300.0,
+    "screen_localization_rate": 0.9,
+    "screen_max_false_matches": 2,
+    "screen_max_frame_ms": 500.0
+  },
+  "note": "criteria fixed before the runs (plan.md); verdict is computed, not eyeballed. Tesseract baselines refreshed 2026-11-21 on the current dataset revision.",
+  "button": {
+    "tesseract": {
+      "exact_match_rate": 0.6262,
+      "mean_character_error_rate": 0.6127,
+      "mean_elapsed_ms": 57.5
+    },
+    "variants": [
+      {
+        "variant": "medium",
+        "comparison_target": "rec_only",
+        "det_rec": {
+          "exact_match_rate": 0.6775,
+          "glyph_found_rate": 0.1174,
+          "mean_character_error_rate": 0.3866,
+          "mean_elapsed_ms": 211.0,
+          "models": "PP-OCRv6_medium_det / PP-OCRv6_medium_rec",
+          "tool_rev": "ffc9a7a-dirty"
+        },
+        "rec_only": {
+          "exact_match_rate": 0.6775,
+          "mean_character_error_rate": 0.3866,
+          "mean_elapsed_ms": 210.9
+        },
+        "verdict": {
+          "delta_accuracy_pp": 5.13,
+          "tesseract_exact_rate": 0.6262,
+          "tesseract_mean_ms": 57.5,
+          "tesseract_median_ms": 62.0,
+          "tesseract_mean_cer": 0.6127,
+          "paddle_exact_rate": 0.6775,
+          "paddle_mean_ms": 210.9,
+          "paddle_median_ms": 203.0,
+          "paddle_mean_cer": 0.3866,
+          "verdict": "keep_tesseract",
+          "reason": "Выигрыш 5.13 п.п. ниже порога 10.0 п.п. — не менять"
+        },
+        "per_target": [
+          {
+            "target": "Header",
+            "count": 27,
+            "tesseract_exact_rate": 1.0,
+            "paddle_exact_rate": 0.0,
+            "exact_delta_pp": -100.0,
+            "tesseract_ms": 27.9,
+            "paddle_ms": 242.4,
+            "tesseract_cer": 0.0,
+            "paddle_cer": 1.0
+          },
+          {
+            "target": "Scientific",
+            "count": 7,
+            "tesseract_exact_rate": 0.0,
+            "paddle_exact_rate": 0.0,
+            "exact_delta_pp": 0.0,
+            "tesseract_ms": 26.9,
+            "paddle_ms": 283.4,
+            "tesseract_cer": 0.2714,
+            "paddle_cer": 1.0
+          },
+          {
+            "target": "clearButton",
+            "count": 22,
+            "tesseract_exact_rate": 0.5,
+            "paddle_exact_rate": 1.0,
+            "exact_delta_pp": 50.0,
+            "tesseract_ms": 58.1,
+            "paddle_ms": 200.9,
+            "tesseract_cer": 0.7727,
+            "paddle_cer": 0.0
+          },
+          {
+            "target": "cosButton",
+            "count": 6,
+            "tesseract_exact_rate": 1.0,
+            "paddle_exact_rate": 1.0,
+            "exact_delta_pp": 0.0,
+            "tesseract_ms": 57.3,
+            "paddle_ms": 164.2,
+            "tesseract_cer": 0.0,
+            "paddle_cer": 0.0
+          },
+          {
+            "target": "decimalSeparatorButton",
+            "count": 34,
+            "tesseract_exact_rate": 0.0294,
+            "paddle_exact_rate": 0.0,
+            "exact_delta_pp": -2.94,
+            "tesseract_ms": 61.4,
+            "paddle_ms": 133.8,
+            "tesseract_cer": 1.9412,
+            "paddle_cer": 1.0
+          },
+          {
+            "target": "degButton",
+            "count": 31,
+            "tesseract_exact_rate": 0.7742,
+            "paddle_exact_rate": 0.7742,
+            "exact_delta_pp": 0.0,
+            "tesseract_ms": 61.3,
+            "paddle_ms": 207.8,
+            "tesseract_cer": 0.5269,
+            "paddle_cer": 0.3118
+          },
+          {
+            "target": "equalButton",
+            "count": 34,
+            "tesseract_exact_rate": 0.0,
+            "paddle_exact_rate": 0.9706,
+            "exact_delta_pp": 97.06,
+            "tesseract_ms": 67.5,
+            "paddle_ms": 194.0,
+            "tesseract_cer": 1.1765,
+            "paddle_cer": 0.0294
+          },
+          {
+            "target": "eulerButton",
+            "count": 34,
+            "tesseract_exact_rate": 0.7941,
+            "paddle_exact_rate": 0.8824,
+            "exact_delta_pp": 8.83,
+            "tesseract_ms": 58.9,
+            "paddle_ms": 227.4,
+            "tesseract_cer": 0.3824,
+            "paddle_cer": 0.2647
+          },
+          {
+            "target": "hypShiftButton",
+            "count": 10,
+            "tesseract_exact_rate": 0.4,
+            "paddle_exact_rate": 1.0,
+            "exact_delta_pp": 60.0,
+            "tesseract_ms": 62.5,
+            "paddle_ms": 164.0,
+            "tesseract_cer": 0.3333,
+            "paddle_cer": 0.0
+          },
+          {
+            "target": "logBase10Button",
+            "count": 34,
+            "tesseract_exact_rate": 0.7941,
+            "paddle_exact_rate": 0.7941,
+            "exact_delta_pp": 0.0,
+            "tesseract_ms": 61.5,
+            "paddle_ms": 201.3,
+            "tesseract_cer": 0.8627,
+            "paddle_cer": 0.2059
+          },
+          {
+            "target": "logBaseEButton",
+            "count": 34,
+            "tesseract_exact_rate": 0.0,
+            "paddle_exact_rate": 0.0,
+            "exact_delta_pp": 0.0,
+            "tesseract_ms": 58.9,
+            "paddle_ms": 228.9,
+            "tesseract_cer": 1.4265,
+            "paddle_cer": 0.6029
+          },
+          {
+            "target": "num0Button",
+            "count": 34,
+            "tesseract_exact_rate": 1.0,
+            "paddle_exact_rate": 1.0,
+            "exact_delta_pp": 0.0,
+            "tesseract_ms": 59.7,
+            "paddle_ms": 206.5,
+            "tesseract_cer": 0.0,
+            "paddle_cer": 0.0
+          },
+          {
+            "target": "num1Button",
+            "count": 27,
+            "tesseract_exact_rate": 0.963,
+            "paddle_exact_rate": 1.0,
+            "exact_delta_pp": 3.7,
+            "tesseract_ms": 60.2,
+            "paddle_ms": 201.2,
+            "tesseract_cer": 0.037,
+            "paddle_cer": 0.0
+          },
+          {
+            "target": "num2Button",
+            "count": 34,
+            "tesseract_exact_rate": 1.0,
+            "paddle_exact_rate": 1.0,
+            "exact_delta_pp": 0.0,
+            "tesseract_ms": 58.5,
+            "paddle_ms": 201.3,
+            "tesseract_cer": 0.0,
+            "paddle_cer": 0.0
+          },
+          {
+            "target": "num3Button",
+            "count": 34,
+            "tesseract_exact_rate": 0.9706,
+            "paddle_exact_rate": 1.0,
+            "exact_delta_pp": 2.94,
+            "tesseract_ms": 59.6,
+            "paddle_ms": 199.9,
+            "tesseract_cer": 0.0294,
+            "paddle_cer": 0.0
+          },
+          {
+            "target": "num4Button",
+            "count": 27,
+            "tesseract_exact_rate": 1.0,
+            "paddle_exact_rate": 1.0,
+            "exact_delta_pp": 0.0,
+            "tesseract_ms": 59.8,
+            "paddle_ms": 203.7,
+            "tesseract_cer": 0.0,
+            "paddle_cer": 0.0
+          },
+          {
+            "target": "num5Button",
+            "count": 34,
+            "tesseract_exact_rate": 1.0,
+            "paddle_exact_rate": 1.0,
+            "exact_delta_pp": 0.0,
+            "tesseract_ms": 59.6,
+            "paddle_ms": 199.9,
+            "tesseract_cer": 0.0,
+            "paddle_cer": 0.0
+          },
+          {
+            "target": "num6Button",
+            "count": 34,
+            "tesseract_exact_rate": 1.0,
+            "paddle_exact_rate": 1.0,
+            "exact_delta_pp": 0.0,
+            "tesseract_ms": 58.5,
+            "paddle_ms": 200.4,
+            "tesseract_cer": 0.0,
+            "paddle_cer": 0.0
+          },
+          {
+            "target": "num7Button",
+            "count": 27,
+            "tesseract_exact_rate": 0.963,
+            "paddle_exact_rate": 1.0,
+            "exact_delta_pp": 3.7,
+            "tesseract_ms": 61.3,
+            "paddle_ms": 199.7,
+            "tesseract_cer": 0.0741,
+            "paddle_cer": 0.0
+          },
+          {
+            "target": "num8Button",
+            "count": 34,
+            "tesseract_exact_rate": 1.0,
+            "paddle_exact_rate": 1.0,
+            "exact_delta_pp": 0.0,
+            "tesseract_ms": 59.3,
+            "paddle_ms": 203.6,
+            "tesseract_cer": 0.0,
+            "paddle_cer": 0.0
+          },
+          {
+            "target": "num9Button",
+            "count": 34,
+            "tesseract_exact_rate": 1.0,
+            "paddle_exact_rate": 1.0,
+            "exact_delta_pp": 0.0,
+            "tesseract_ms": 61.7,
+            "paddle_ms": 201.7,
+            "tesseract_cer": 0.0,
+            "paddle_cer": 0.0
+          },
+          {
+            "target": "piButton",
+            "count": 34,
+            "tesseract_exact_rate": 0.0,
+            "paddle_exact_rate": 0.5,
+            "exact_delta_pp": 50.0,
+            "tesseract_ms": 61.5,
+            "paddle_ms": 269.4,
+            "tesseract_cer": 3.3529,
+            "paddle_cer": 2.2353
+          },
+          {
+            "target": "plusButton",
+            "count": 34,
+            "tesseract_exact_rate": 0.5294,
+            "paddle_exact_rate": 0.0,
+            "exact_delta_pp": -52.94,
+            "tesseract_ms": 61.9,
+            "paddle_ms": 200.8,
+            "tesseract_cer": 0.9412,
+            "paddle_cer": 1.0
+          },
+          {
+            "target": "radButton",
+            "count": 3,
+            "tesseract_exact_rate": 1.0,
+            "paddle_exact_rate": 1.0,
+            "exact_delta_pp": 0.0,
+            "tesseract_ms": 62.0,
+            "paddle_ms": 187.3,
+            "tesseract_cer": 0.0,
+            "paddle_cer": 0.0
+          },
+          {
+            "target": "shiftButton",
+            "count": 34,
+            "tesseract_exact_rate": 0.0,
+            "paddle_exact_rate": 0.2353,
+            "exact_delta_pp": 23.53,
+            "tesseract_ms": 61.7,
+            "paddle_ms": 269.3,
+            "tesseract_cer": 1.4314,
+            "paddle_cer": 0.7255
+          },
+          {
+            "target": "trigButton",
+            "count": 34,
+            "tesseract_exact_rate": 0.0,
+            "paddle_exact_rate": 0.0,
+            "exact_delta_pp": 0.0,
+            "tesseract_ms": 26.5,
+            "paddle_ms": 266.4,
+            "tesseract_cer": 0.3326,
+            "paddle_cer": 1.0
+          },
+          {
+            "target": "trigShiftButton",
+            "count": 10,
+            "tesseract_exact_rate": 0.0,
+            "paddle_exact_rate": 0.3,
+            "exact_delta_pp": 30.0,
+            "tesseract_ms": 59.5,
+            "paddle_ms": 165.7,
+            "tesseract_cer": 0.8667,
+            "paddle_cer": 0.2666
+          }
+        ]
+      },
+      {
+        "variant": "small",
+        "comparison_target": "rec_only",
+        "det_rec": {
+          "exact_match_rate": 0.6491,
+          "glyph_found_rate": 0.1336,
+          "mean_character_error_rate": 0.4132,
+          "mean_elapsed_ms": 53.4,
+          "models": "PP-OCRv6_small_det / PP-OCRv6_small_rec",
+          "tool_rev": "ffc9a7a-dirty"
+        },
+        "rec_only": {
+          "exact_match_rate": 0.6545,
+          "mean_character_error_rate": 0.4046,
+          "mean_elapsed_ms": 117.8
+        },
+        "verdict": {
+          "delta_accuracy_pp": 2.83,
+          "tesseract_exact_rate": 0.6262,
+          "tesseract_mean_ms": 57.5,
+          "tesseract_median_ms": 62.0,
+          "tesseract_mean_cer": 0.6127,
+          "paddle_exact_rate": 0.6545,
+          "paddle_mean_ms": 117.8,
+          "paddle_median_ms": 110.0,
+          "paddle_mean_cer": 0.4046,
+          "verdict": "keep_tesseract",
+          "reason": "Выигрыш 2.83 п.п. ниже порога 10.0 п.п. — не менять"
+        },
+        "per_target": [
+          {
+            "target": "Header",
+            "count": 27,
+            "tesseract_exact_rate": 1.0,
+            "paddle_exact_rate": 0.0,
+            "exact_delta_pp": -100.0,
+            "tesseract_ms": 27.9,
+            "paddle_ms": 140.0,
+            "tesseract_cer": 0.0,
+            "paddle_cer": 1.0
+          },
+          {
+            "target": "Scientific",
+            "count": 7,
+            "tesseract_exact_rate": 0.0,
+            "paddle_exact_rate": 0.0,
+            "exact_delta_pp": 0.0,
+            "tesseract_ms": 26.9,
+            "paddle_ms": 196.7,
+            "tesseract_cer": 0.2714,
+            "paddle_cer": 1.0
+          },
+          {
+            "target": "clearButton",
+            "count": 22,
+            "tesseract_exact_rate": 0.5,
+            "paddle_exact_rate": 1.0,
+            "exact_delta_pp": 50.0,
+            "tesseract_ms": 58.1,
+            "paddle_ms": 114.3,
+            "tesseract_cer": 0.7727,
+            "paddle_cer": 0.0
+          },
+          {
+            "target": "cosButton",
+            "count": 6,
+            "tesseract_exact_rate": 1.0,
+            "paddle_exact_rate": 1.0,
+            "exact_delta_pp": 0.0,
+            "tesseract_ms": 57.3,
+            "paddle_ms": 75.8,
+            "tesseract_cer": 0.0,
+            "paddle_cer": 0.0
+          },
+          {
+            "target": "decimalSeparatorButton",
+            "count": 34,
+            "tesseract_exact_rate": 0.0294,
+            "paddle_exact_rate": 0.0,
+            "exact_delta_pp": -2.94,
+            "tesseract_ms": 61.4,
+            "paddle_ms": 96.1,
+            "tesseract_cer": 1.9412,
+            "paddle_cer": 1.0
+          },
+          {
+            "target": "degButton",
+            "count": 31,
+            "tesseract_exact_rate": 0.7742,
+            "paddle_exact_rate": 0.7742,
+            "exact_delta_pp": 0.0,
+            "tesseract_ms": 61.3,
+            "paddle_ms": 107.3,
+            "tesseract_cer": 0.5269,
+            "paddle_cer": 0.2258
+          },
+          {
+            "target": "equalButton",
+            "count": 34,
+            "tesseract_exact_rate": 0.0,
+            "paddle_exact_rate": 0.0294,
+            "exact_delta_pp": 2.94,
+            "tesseract_ms": 67.5,
+            "paddle_ms": 117.2,
+            "tesseract_cer": 1.1765,
+            "paddle_cer": 0.9706
+          },
+          {
+            "target": "eulerButton",
+            "count": 34,
+            "tesseract_exact_rate": 0.7941,
+            "paddle_exact_rate": 0.8824,
+            "exact_delta_pp": 8.83,
+            "tesseract_ms": 58.9,
+            "paddle_ms": 122.6,
+            "tesseract_cer": 0.3824,
+            "paddle_cer": 0.2647
+          },
+          {
+            "target": "hypShiftButton",
+            "count": 10,
+            "tesseract_exact_rate": 0.4,
+            "paddle_exact_rate": 1.0,
+            "exact_delta_pp": 60.0,
+            "tesseract_ms": 62.5,
+            "paddle_ms": 82.8,
+            "tesseract_cer": 0.3333,
+            "paddle_cer": 0.0
+          },
+          {
+            "target": "logBase10Button",
+            "count": 34,
+            "tesseract_exact_rate": 0.7941,
+            "paddle_exact_rate": 0.7941,
+            "exact_delta_pp": 0.0,
+            "tesseract_ms": 61.5,
+            "paddle_ms": 113.4,
+            "tesseract_cer": 0.8627,
+            "paddle_cer": 0.2059
+          },
+          {
+            "target": "logBaseEButton",
+            "count": 34,
+            "tesseract_exact_rate": 0.0,
+            "paddle_exact_rate": 0.0,
+            "exact_delta_pp": 0.0,
+            "tesseract_ms": 58.9,
+            "paddle_ms": 120.9,
+            "tesseract_cer": 1.4265,
+            "paddle_cer": 0.6912
+          },
+          {
+            "target": "num0Button",
+            "count": 34,
+            "tesseract_exact_rate": 1.0,
+            "paddle_exact_rate": 1.0,
+            "exact_delta_pp": 0.0,
+            "tesseract_ms": 59.7,
+            "paddle_ms": 117.1,
+            "tesseract_cer": 0.0,
+            "paddle_cer": 0.0
+          },
+          {
+            "target": "num1Button",
+            "count": 27,
+            "tesseract_exact_rate": 0.963,
+            "paddle_exact_rate": 1.0,
+            "exact_delta_pp": 3.7,
+            "tesseract_ms": 60.2,
+            "paddle_ms": 114.0,
+            "tesseract_cer": 0.037,
+            "paddle_cer": 0.0
+          },
+          {
+            "target": "num2Button",
+            "count": 34,
+            "tesseract_exact_rate": 1.0,
+            "paddle_exact_rate": 1.0,
+            "exact_delta_pp": 0.0,
+            "tesseract_ms": 58.5,
+            "paddle_ms": 113.6,
+            "tesseract_cer": 0.0,
+            "paddle_cer": 0.0
+          },
+          {
+            "target": "num3Button",
+            "count": 34,
+            "tesseract_exact_rate": 0.9706,
+            "paddle_exact_rate": 1.0,
+            "exact_delta_pp": 2.94,
+            "tesseract_ms": 59.6,
+            "paddle_ms": 114.4,
+            "tesseract_cer": 0.0294,
+            "paddle_cer": 0.0
+          },
+          {
+            "target": "num4Button",
+            "count": 27,
+            "tesseract_exact_rate": 1.0,
+            "paddle_exact_rate": 1.0,
+            "exact_delta_pp": 0.0,
+            "tesseract_ms": 59.8,
+            "paddle_ms": 111.7,
+            "tesseract_cer": 0.0,
+            "paddle_cer": 0.0
+          },
+          {
+            "target": "num5Button",
+            "count": 34,
+            "tesseract_exact_rate": 1.0,
+            "paddle_exact_rate": 1.0,
+            "exact_delta_pp": 0.0,
+            "tesseract_ms": 59.6,
+            "paddle_ms": 112.6,
+            "tesseract_cer": 0.0,
+            "paddle_cer": 0.0
+          },
+          {
+            "target": "num6Button",
+            "count": 34,
+            "tesseract_exact_rate": 1.0,
+            "paddle_exact_rate": 1.0,
+            "exact_delta_pp": 0.0,
+            "tesseract_ms": 58.5,
+            "paddle_ms": 113.2,
+            "tesseract_cer": 0.0,
+            "paddle_cer": 0.0
+          },
+          {
+            "target": "num7Button",
+            "count": 27,
+            "tesseract_exact_rate": 0.963,
+            "paddle_exact_rate": 1.0,
+            "exact_delta_pp": 3.7,
+            "tesseract_ms": 61.3,
+            "paddle_ms": 118.6,
+            "tesseract_cer": 0.0741,
+            "paddle_cer": 0.0
+          },
+          {
+            "target": "num8Button",
+            "count": 34,
+            "tesseract_exact_rate": 1.0,
+            "paddle_exact_rate": 1.0,
+            "exact_delta_pp": 0.0,
+            "tesseract_ms": 59.3,
+            "paddle_ms": 111.2,
+            "tesseract_cer": 0.0,
+            "paddle_cer": 0.0
+          },
+          {
+            "target": "num9Button",
+            "count": 34,
+            "tesseract_exact_rate": 1.0,
+            "paddle_exact_rate": 1.0,
+            "exact_delta_pp": 0.0,
+            "tesseract_ms": 61.7,
+            "paddle_ms": 114.5,
+            "tesseract_cer": 0.0,
+            "paddle_cer": 0.0
+          },
+          {
+            "target": "piButton",
+            "count": 34,
+            "tesseract_exact_rate": 0.0,
+            "paddle_exact_rate": 0.5,
+            "exact_delta_pp": 50.0,
+            "tesseract_ms": 61.5,
+            "paddle_ms": 137.5,
+            "tesseract_cer": 3.3529,
+            "paddle_cer": 2.0588
+          },
+          {
+            "target": "plusButton",
+            "count": 34,
+            "tesseract_exact_rate": 0.5294,
+            "paddle_exact_rate": 0.2647,
+            "exact_delta_pp": -26.47,
+            "tesseract_ms": 61.9,
+            "paddle_ms": 112.6,
+            "tesseract_cer": 0.9412,
+            "paddle_cer": 0.7353
+          },
+          {
+            "target": "radButton",
+            "count": 3,
+            "tesseract_exact_rate": 1.0,
+            "paddle_exact_rate": 1.0,
+            "exact_delta_pp": 0.0,
+            "tesseract_ms": 62.0,
+            "paddle_ms": 93.3,
+            "tesseract_cer": 0.0,
+            "paddle_cer": 0.0
+          },
+          {
+            "target": "shiftButton",
+            "count": 34,
+            "tesseract_exact_rate": 0.0,
+            "paddle_exact_rate": 0.3824,
+            "exact_delta_pp": 38.24,
+            "tesseract_ms": 61.7,
+            "paddle_ms": 137.9,
+            "tesseract_cer": 1.4314,
+            "paddle_cer": 0.6274
+          },
+          {
+            "target": "trigButton",
+            "count": 34,
+            "tesseract_exact_rate": 0.0,
+            "paddle_exact_rate": 0.0,
+            "exact_delta_pp": 0.0,
+            "tesseract_ms": 26.5,
+            "paddle_ms": 147.5,
+            "tesseract_cer": 0.3326,
+            "paddle_cer": 1.0
+          },
+          {
+            "target": "trigShiftButton",
+            "count": 10,
+            "tesseract_exact_rate": 0.0,
+            "paddle_exact_rate": 0.4,
+            "exact_delta_pp": 40.0,
+            "tesseract_ms": 59.5,
+            "paddle_ms": 76.6,
+            "tesseract_cer": 0.8667,
+            "paddle_cer": 0.2
+          }
+        ]
+      },
+      {
+        "variant": "tiny",
+        "comparison_target": "rec_only",
+        "det_rec": {
+          "exact_match_rate": 0.5911,
+          "glyph_found_rate": 0.0918,
+          "mean_character_error_rate": 0.5676,
+          "mean_elapsed_ms": 20.1,
+          "models": "PP-OCRv6_tiny_det / PP-OCRv6_tiny_rec",
+          "tool_rev": "ffc9a7a-dirty"
+        },
+        "rec_only": {
+          "exact_match_rate": 0.6599,
+          "mean_character_error_rate": 0.5187,
+          "mean_elapsed_ms": 91.1
+        },
+        "verdict": {
+          "delta_accuracy_pp": 3.37,
+          "tesseract_exact_rate": 0.6262,
+          "tesseract_mean_ms": 57.5,
+          "tesseract_median_ms": 62.0,
+          "tesseract_mean_cer": 0.6127,
+          "paddle_exact_rate": 0.6599,
+          "paddle_mean_ms": 91.1,
+          "paddle_median_ms": 94.0,
+          "paddle_mean_cer": 0.5187,
+          "verdict": "keep_tesseract",
+          "reason": "Выигрыш 3.37 п.п. ниже порога 10.0 п.п. — не менять"
+        },
+        "per_target": [
+          {
+            "target": "Header",
+            "count": 27,
+            "tesseract_exact_rate": 1.0,
+            "paddle_exact_rate": 0.0,
+            "exact_delta_pp": -100.0,
+            "tesseract_ms": 27.9,
+            "paddle_ms": 114.6,
+            "tesseract_cer": 0.0,
+            "paddle_cer": 1.1
+          },
+          {
+            "target": "Scientific",
+            "count": 7,
+            "tesseract_exact_rate": 0.0,
+            "paddle_exact_rate": 0.0,
+            "exact_delta_pp": 0.0,
+            "tesseract_ms": 26.9,
+            "paddle_ms": 161.0,
+            "tesseract_cer": 0.2714,
+            "paddle_cer": 1.1857
+          },
+          {
+            "target": "clearButton",
+            "count": 22,
+            "tesseract_exact_rate": 0.5,
+            "paddle_exact_rate": 1.0,
+            "exact_delta_pp": 50.0,
+            "tesseract_ms": 58.1,
+            "paddle_ms": 88.2,
+            "tesseract_cer": 0.7727,
+            "paddle_cer": 0.0
+          },
+          {
+            "target": "cosButton",
+            "count": 6,
+            "tesseract_exact_rate": 1.0,
+            "paddle_exact_rate": 1.0,
+            "exact_delta_pp": 0.0,
+            "tesseract_ms": 57.3,
+            "paddle_ms": 49.5,
+            "tesseract_cer": 0.0,
+            "paddle_cer": 0.0
+          },
+          {
+            "target": "decimalSeparatorButton",
+            "count": 34,
+            "tesseract_exact_rate": 0.0294,
+            "paddle_exact_rate": 0.0,
+            "exact_delta_pp": -2.94,
+            "tesseract_ms": 61.4,
+            "paddle_ms": 85.9,
+            "tesseract_cer": 1.9412,
+            "paddle_cer": 1.0
+          },
+          {
+            "target": "degButton",
+            "count": 31,
+            "tesseract_exact_rate": 0.7742,
+            "paddle_exact_rate": 0.7742,
+            "exact_delta_pp": 0.0,
+            "tesseract_ms": 61.3,
+            "paddle_ms": 75.6,
+            "tesseract_cer": 0.5269,
+            "paddle_cer": 0.3871
+          },
+          {
+            "target": "equalButton",
+            "count": 34,
+            "tesseract_exact_rate": 0.0,
+            "paddle_exact_rate": 0.3529,
+            "exact_delta_pp": 35.29,
+            "tesseract_ms": 67.5,
+            "paddle_ms": 90.6,
+            "tesseract_cer": 1.1765,
+            "paddle_cer": 0.6471
+          },
+          {
+            "target": "eulerButton",
+            "count": 34,
+            "tesseract_exact_rate": 0.7941,
+            "paddle_exact_rate": 0.8824,
+            "exact_delta_pp": 8.83,
+            "tesseract_ms": 58.9,
+            "paddle_ms": 92.2,
+            "tesseract_cer": 0.3824,
+            "paddle_cer": 0.2647
+          },
+          {
+            "target": "hypShiftButton",
+            "count": 10,
+            "tesseract_exact_rate": 0.4,
+            "paddle_exact_rate": 1.0,
+            "exact_delta_pp": 60.0,
+            "tesseract_ms": 62.5,
+            "paddle_ms": 53.1,
+            "tesseract_cer": 0.3333,
+            "paddle_cer": 0.0
+          },
+          {
+            "target": "logBase10Button",
+            "count": 34,
+            "tesseract_exact_rate": 0.7941,
+            "paddle_exact_rate": 0.7941,
+            "exact_delta_pp": 0.0,
+            "tesseract_ms": 61.5,
+            "paddle_ms": 86.9,
+            "tesseract_cer": 0.8627,
+            "paddle_cer": 0.3333
+          },
+          {
+            "target": "logBaseEButton",
+            "count": 34,
+            "tesseract_exact_rate": 0.0,
+            "paddle_exact_rate": 0.0,
+            "exact_delta_pp": 0.0,
+            "tesseract_ms": 58.9,
+            "paddle_ms": 93.3,
+            "tesseract_cer": 1.4265,
+            "paddle_cer": 1.4412
+          },
+          {
+            "target": "num0Button",
+            "count": 34,
+            "tesseract_exact_rate": 1.0,
+            "paddle_exact_rate": 1.0,
+            "exact_delta_pp": 0.0,
+            "tesseract_ms": 59.7,
+            "paddle_ms": 96.6,
+            "tesseract_cer": 0.0,
+            "paddle_cer": 0.0
+          },
+          {
+            "target": "num1Button",
+            "count": 27,
+            "tesseract_exact_rate": 0.963,
+            "paddle_exact_rate": 1.0,
+            "exact_delta_pp": 3.7,
+            "tesseract_ms": 60.2,
+            "paddle_ms": 88.5,
+            "tesseract_cer": 0.037,
+            "paddle_cer": 0.0
+          },
+          {
+            "target": "num2Button",
+            "count": 34,
+            "tesseract_exact_rate": 1.0,
+            "paddle_exact_rate": 1.0,
+            "exact_delta_pp": 0.0,
+            "tesseract_ms": 58.5,
+            "paddle_ms": 92.0,
+            "tesseract_cer": 0.0,
+            "paddle_cer": 0.0
+          },
+          {
+            "target": "num3Button",
+            "count": 34,
+            "tesseract_exact_rate": 0.9706,
+            "paddle_exact_rate": 1.0,
+            "exact_delta_pp": 2.94,
+            "tesseract_ms": 59.6,
+            "paddle_ms": 88.1,
+            "tesseract_cer": 0.0294,
+            "paddle_cer": 0.0
+          },
+          {
+            "target": "num4Button",
+            "count": 27,
+            "tesseract_exact_rate": 1.0,
+            "paddle_exact_rate": 1.0,
+            "exact_delta_pp": 0.0,
+            "tesseract_ms": 59.8,
+            "paddle_ms": 88.0,
+            "tesseract_cer": 0.0,
+            "paddle_cer": 0.0
+          },
+          {
+            "target": "num5Button",
+            "count": 34,
+            "tesseract_exact_rate": 1.0,
+            "paddle_exact_rate": 1.0,
+            "exact_delta_pp": 0.0,
+            "tesseract_ms": 59.6,
+            "paddle_ms": 91.9,
+            "tesseract_cer": 0.0,
+            "paddle_cer": 0.0
+          },
+          {
+            "target": "num6Button",
+            "count": 34,
+            "tesseract_exact_rate": 1.0,
+            "paddle_exact_rate": 1.0,
+            "exact_delta_pp": 0.0,
+            "tesseract_ms": 58.5,
+            "paddle_ms": 90.6,
+            "tesseract_cer": 0.0,
+            "paddle_cer": 0.0
+          },
+          {
+            "target": "num7Button",
+            "count": 27,
+            "tesseract_exact_rate": 0.963,
+            "paddle_exact_rate": 1.0,
+            "exact_delta_pp": 3.7,
+            "tesseract_ms": 61.3,
+            "paddle_ms": 88.5,
+            "tesseract_cer": 0.0741,
+            "paddle_cer": 0.0
+          },
+          {
+            "target": "num8Button",
+            "count": 34,
+            "tesseract_exact_rate": 1.0,
+            "paddle_exact_rate": 1.0,
+            "exact_delta_pp": 0.0,
+            "tesseract_ms": 59.3,
+            "paddle_ms": 90.5,
+            "tesseract_cer": 0.0,
+            "paddle_cer": 0.0
+          },
+          {
+            "target": "num9Button",
+            "count": 34,
+            "tesseract_exact_rate": 1.0,
+            "paddle_exact_rate": 1.0,
+            "exact_delta_pp": 0.0,
+            "tesseract_ms": 61.7,
+            "paddle_ms": 88.7,
+            "tesseract_cer": 0.0,
+            "paddle_cer": 0.0
+          },
+          {
+            "target": "piButton",
+            "count": 34,
+            "tesseract_exact_rate": 0.0,
+            "paddle_exact_rate": 0.2353,
+            "exact_delta_pp": 23.53,
+            "tesseract_ms": 61.5,
+            "paddle_ms": 95.6,
+            "tesseract_cer": 3.3529,
+            "paddle_cer": 3.2059
+          },
+          {
+            "target": "plusButton",
+            "count": 34,
+            "tesseract_exact_rate": 0.5294,
+            "paddle_exact_rate": 0.2059,
+            "exact_delta_pp": -32.35,
+            "tesseract_ms": 61.9,
+            "paddle_ms": 87.8,
+            "tesseract_cer": 0.9412,
+            "paddle_cer": 0.7941
+          },
+          {
+            "target": "radButton",
+            "count": 3,
+            "tesseract_exact_rate": 1.0,
+            "paddle_exact_rate": 1.0,
+            "exact_delta_pp": 0.0,
+            "tesseract_ms": 62.0,
+            "paddle_ms": 78.3,
+            "tesseract_cer": 0.0,
+            "paddle_cer": 0.0
+          },
+          {
+            "target": "shiftButton",
+            "count": 34,
+            "tesseract_exact_rate": 0.0,
+            "paddle_exact_rate": 0.4706,
+            "exact_delta_pp": 47.06,
+            "tesseract_ms": 61.7,
+            "paddle_ms": 95.0,
+            "tesseract_cer": 1.4314,
+            "paddle_cer": 1.0588
+          },
+          {
+            "target": "trigButton",
+            "count": 34,
+            "tesseract_exact_rate": 0.0,
+            "paddle_exact_rate": 0.0,
+            "exact_delta_pp": 0.0,
+            "tesseract_ms": 26.5,
+            "paddle_ms": 111.2,
+            "tesseract_cer": 0.3326,
+            "paddle_cer": 1.0407
+          },
+          {
+            "target": "trigShiftButton",
+            "count": 10,
+            "tesseract_exact_rate": 0.0,
+            "paddle_exact_rate": 0.5,
+            "exact_delta_pp": 50.0,
+            "tesseract_ms": 59.5,
+            "paddle_ms": 54.6,
+            "tesseract_cer": 0.8667,
+            "paddle_cer": 0.1666
+          }
+        ]
+      }
+    ]
+  },
+  "screen": {
+    "tesseract": {
+      "localization_rate": 0.2653,
+      "false_match_count": 27,
+      "mean_bbox_iou": 0.0503
+    },
+    "variants": [
+      {
+        "variant": "medium",
+        "models": null,
+        "tool_rev": null,
+        "verdict": {
+          "tesseract_localization_rate": 0.2653,
+          "tesseract_false_matches": 27,
+          "tesseract_mean_iou": 0.0503,
+          "paddle_localization_rate": 0.5102,
+          "paddle_false_matches": 0,
+          "paddle_mean_iou": 0.0535,
+          "paddle_mean_frame_ms": 12924.0,
+          "verdict": "keep_tesseract",
+          "reason": "Paddle не проходит экранные пороги: локализация 51% < 90%; 12924 мс/кадр > 500.0 мс"
+        }
+      },
+      {
+        "variant": "small",
+        "models": "PP-OCRv6_small_det / PP-OCRv6_small_rec",
+        "tool_rev": "d75a38c",
+        "verdict": {
+          "tesseract_localization_rate": 0.2653,
+          "tesseract_false_matches": 27,
+          "tesseract_mean_iou": 0.0503,
+          "paddle_localization_rate": 0.2041,
+          "paddle_false_matches": 0,
+          "paddle_mean_iou": 0.0576,
+          "paddle_mean_frame_ms": 7984.3,
+          "verdict": "keep_tesseract",
+          "reason": "Paddle не проходит экранные пороги: локализация 20% < 90%; 7984 мс/кадр > 500.0 мс"
+        }
+      },
+      {
+        "variant": "tiny",
+        "models": "PP-OCRv6_tiny_det / PP-OCRv6_tiny_rec",
+        "tool_rev": "d75a38c",
+        "verdict": {
+          "tesseract_localization_rate": 0.2653,
+          "tesseract_false_matches": 27,
+          "tesseract_mean_iou": 0.0503,
+          "paddle_localization_rate": 0.2041,
+          "paddle_false_matches": 0,
+          "paddle_mean_iou": 0.0444,
+          "paddle_mean_frame_ms": 2372.4,
+          "verdict": "keep_tesseract",
+          "reason": "Paddle не проходит экранные пороги: локализация 20% < 90%; 2372 мс/кадр > 500.0 мс"
+        }
+      }
+    ]
+  }
+}
